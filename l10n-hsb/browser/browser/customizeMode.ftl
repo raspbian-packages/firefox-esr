@@ -1,0 +1,49 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+customize-mode-restore-defaults =
+    .label = Standard wobnowić
+customize-mode-menu-and-toolbars-header = Ćehńće swoje najlubše zapiski do symboloweje lajsty abo přeběžkoweho menija.
+customize-mode-overflow-list-title = Přeběžkowy meni
+customize-mode-uidensity =
+    .label = Hustosć
+customize-mode-done =
+    .label = Dokónčeny
+customize-mode-toolbars =
+    .label = Symbolowe lajsty
+customize-mode-titlebar =
+    .label = Titulowa lajsta
+customize-mode-uidensity-menu-touch =
+    .label = Dótknjenje
+    .tooltiptext = Dótknjenje
+    .accesskey = D
+customize-mode-uidensity-auto-touch-mode-checkbox =
+    .label = Dótknjenje za tabletowy modus wužiwać
+customize-mode-overflow-list-description = Přesuńće zapiski sem, zo byšće je w dosahu, ale zwonka wašeje symboloweje lajsty dźeržał…
+customize-mode-uidensity-menu-normal =
+    .label = Normalny
+    .tooltiptext = Normalny
+    .accesskey = N
+customize-mode-uidensity-menu-compact-unsupported =
+    .label = Kompaktny (njepodpěruje so)
+    .tooltiptext = Kompaktny (njepodpěruje so)
+    .accesskey = K
+customize-mode-undo-cmd =
+    .label = Cofnyć
+customize-mode-uidensity-link = Nastajenja woknoweje hustoty
+customize-mode-lwthemes-link-2 = Drasty rjadować
+customize-mode-lwthemes-link = Drasty rjadować
+customize-mode-touchbar-cmd =
+    .label = Dótknjensku lajstu přiměrić…
+customize-mode-downloads-button-autohide =
+    .label = Tłóčatko schować, hdyž prózdne
+
+## Labels for the special items that can be added to toolbars in customize mode
+
+customize-mode-toolbarspring =
+    .title = Fleksibelna mjezota
+customize-mode-toolbarseparator =
+    .title = Dźělatko
+customize-mode-toolbarspacer =
+    .title = Mjezota
