@@ -1,0 +1,66 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+### These strings are used inside the Inspector
+### which is available from the Browser Tools sub-menu -> 'Inspect'.
+
+# A title text for the spectrum dragger panel in the color picker tooltip.
+colorpicker-tooltip-spectrum-dragger-title = Spektrs
+# A title text for the eyedropper in the color picker tooltip.
+colorpicker-tooltip-eyedropper-title = Izvēlieties krāsu uz lapas
+# A title text for the closest color name shown in the color picker tooltip, used together with the actual color.
+# Variables:
+#   $colorName (String): the color name the current color is closest to.
+colorpicker-tooltip-color-name-title = Vistuvāk: { $colorName }
+# A title text for the hue slider in the color picker tooltip.
+colorpicker-tooltip-hue-slider-title = Nokrāsa
+# A title text for the alpha slider in the color picker tooltip.
+colorpicker-tooltip-alpha-slider-title = Necaurspīdība
+# A text for the toggle for the element-specific pseudo-classes panel.
+inspector-element-specific-pseudo-classes-heading = Elementiem specifiskas pseidoklases
+# A title text for the button in the Inspector toolbar that opens the menu
+# controlling how the Inspector panels are split.
+inspector-split-orientation-button-title = Paneļa izkārtojums
+# A label for the split orientation menu item that switches the layout
+# automatically based on the panel width.
+inspector-split-orientation-auto = Automātisks
+# A label for the split orientation menu item that locks the panels side by side.
+inspector-split-orientation-side-by-side = Blakus
+# A label for the split orientation menu item that locks the panels on top of
+# each other.
+inspector-split-orientation-stacked = Cits virs cita
+# A title text for the light color scheme emulation options
+inspector-color-scheme-emulation-light =
+    .title = Ieslēgt/izslēgt gaišās krāsu shēmas emulāciju lapai
+# A title text for the dark color scheme emulation options
+inspector-color-scheme-emulation-dark =
+    .title = Ieslēgt/izslēgt tumšās krāsu shēmas emulāciju lapai
+# A title text for the emulation panel toggle button in the Rule View toolbar
+# that toggles the emulation features panel.
+inspector-emulation-panel-toggle =
+    .aria-label = Pārslēgt CSS emulācijas funkcijas
+    .title = Pārslēgt CSS emulācijas funkcijas
+inspector-emulation-panel-color-scheme = Krāsu shēmas emulācija
+# A label text for the print emulation options
+inspector-emulation-panel-print = Aktivēt
+    .aria-label = Iespējot drukāto mediju emulāciju
+# A label text for the light color scheme emulation radio button option.
+inspector-emulation-panel-color-scheme-light = Gaišs
+    .aria-label = Iespējot gaišās krāsu shēmas emulāciju
+# A label text for the dark color scheme emulation radio button option.
+inspector-emulation-panel-color-scheme-dark = Tumšs
+    .aria-label = Iespējot tumšās krāsu shēmas emulāciju
+# A label text for the no color scheme emulation radio button option (uses user's preference).
+inspector-emulation-panel-color-scheme-none = Nav emulācijas
+    .aria-label = Atspējot krāsu shēmas emulāciju
+# A label text for the reduced motion emulation radio button option.
+inspector-emulation-panel-reduced-motion-reduce = Samazināt
+    .aria-label = Iespējot samazinātas kustības emulāciju
+# A label text for the no preference for reduced motion emulation radio button option.
+inspector-emulation-panel-reduced-motion-no-preference = Nav priekšrocību
+    .aria-label = Iespējot bez preferences samazinātas kustības emulācijai
+# A label text for the no reduced motion emulation radio button option (uses user's preference).
+inspector-emulation-panel-reduced-motion-none = Nav emulācijas
+    .aria-label = Atspējot samazinātas kustības emulāciju
