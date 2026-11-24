@@ -1,0 +1,35 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+customize-mode-restore-defaults =
+    .label = Buyisela ezisisiseko
+customize-mode-uidensity =
+    .label = Uxinano
+customize-mode-done =
+    .label = Kugqityiwe
+customize-mode-toolbars =
+    .label = &Iithulbha
+customize-mode-titlebar =
+    .label = Ibha yomxholo
+customize-mode-uidensity-menu-touch =
+    .label = Chukumisa
+    .tooltiptext = Chukumisa
+    .accesskey = C
+customize-mode-uidensity-auto-touch-mode-checkbox =
+    .label = Sebenzisa uChukumisa kwiMowudi yeTablethi
+customize-mode-uidensity-menu-normal =
+    .label = Okuqhelekileyo
+    .tooltiptext = Okuqhelekileyo
+    .accesskey = O
+customize-mode-undo-cmd =
+    .label = Lungisa okwenzileyo
+
+## Labels for the special items that can be added to toolbars in customize mode
+
+customize-mode-toolbarspring =
+    .title = Isithuba esiGobekayo
+customize-mode-toolbarseparator =
+    .title = Isahlukanisi
+customize-mode-toolbarspacer =
+    .title = Isithuba
