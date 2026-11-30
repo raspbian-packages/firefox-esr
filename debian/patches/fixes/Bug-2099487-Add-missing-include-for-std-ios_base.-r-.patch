@@ -1,0 +1,77 @@
+From: Mike Hommey <mh+mozilla@glandium.org>
+Date: Tue, 1 Dec 2026 08:49:31 +0900
+Subject: Bug 2099487 - Add missing include for std::ios_base. r?masayuki
+
+This was fixed upstream in https://github.com/hunspell/hunspell/commit/5f0c5b2c9c1f6467661382ebe82a8626c20ec385
+
+Differential Revision: https://phabricator.services.mozilla.com/D347619
+---
+ extensions/spellcheck/hunspell/moz.yaml       |  1 +
+ ...5b2c9c1f6467661382ebe82a8626c20ec385.patch | 33 +++++++++++++++++++
+ extensions/spellcheck/hunspell/src/csutil.hxx |  1 +
+ 3 files changed, 35 insertions(+)
+ create mode 100644 extensions/spellcheck/hunspell/patches/5f0c5b2c9c1f6467661382ebe82a8626c20ec385.patch
+
+diff --git a/extensions/spellcheck/hunspell/moz.yaml b/extensions/spellcheck/hunspell/moz.yaml
+index a21e8bd..f426451 100644
+--- a/extensions/spellcheck/hunspell/moz.yaml
++++ b/extensions/spellcheck/hunspell/moz.yaml
+@@ -42,6 +42,7 @@ vendoring:
+     - patches/bug1739761.patch
+     - patches/bug2037089-build-fixes.patch
+     - patches/bug2037089-hentry-pack.patch
++    - patches/5f0c5b2c9c1f6467661382ebe82a8626c20ec385.patch
+ 
+   update-actions:
+     - action: move-dir
+diff --git a/extensions/spellcheck/hunspell/patches/5f0c5b2c9c1f6467661382ebe82a8626c20ec385.patch b/extensions/spellcheck/hunspell/patches/5f0c5b2c9c1f6467661382ebe82a8626c20ec385.patch
+new file mode 100644
+index 0000000..8054f22
+--- /dev/null
++++ b/extensions/spellcheck/hunspell/patches/5f0c5b2c9c1f6467661382ebe82a8626c20ec385.patch
+@@ -0,0 +1,33 @@
++From 5f0c5b2c9c1f6467661382ebe82a8626c20ec385 Mon Sep 17 00:00:00 2001
++From: ptrcnull <git@ptrcnull.me>
++Date: Sun, 15 Nov 2026 19:54:14 +0100
++Subject: [PATCH] Add missing include for std::ios_base
++
++`std::ios_base::openmode` is being used in the following file,
++which is defined in the `<ios>` header.
++Presently, the code compiles in some environments, but not in others,
++the WASI sysroot used during building Firefox being one of those:
++```
++src/hunspell/csutil.hxx:128:38: error: incomplete type 'std::ios_base' named in nested name specifier
++  128 |                                      std::ios_base::openmode mode);
++      |                                      ^~~~~~~~~~~~~~~
++/usr/share/wasi-sysroot/include/wasm32-wasip1/c++/v1/__fwd/ios.h:21:33: note: forward declaration of 'std::ios_base'
++   21 | class _LIBCPP_EXPORTED_FROM_ABI ios_base;
++      |                                 ^
++```
++---
++ src/hunspell/csutil.hxx | 1 +
++ 1 file changed, 1 insertion(+)
++
++diff --git a/src/hunspell/csutil.hxx b/src/hunspell/csutil.hxx
++index bc196a57c..205f2a942 100644
++--- a/src/csutil.hxx
+++++ b/src/csutil.hxx
++@@ -81,6 +81,7 @@
++ #include <cassert>
++ #include <cstring>
++ #include <algorithm>
+++#include <ios>
++ #include "w_char.hxx"
++ #include "htypes.hxx"
++ 
+diff --git a/extensions/spellcheck/hunspell/src/csutil.hxx b/extensions/spellcheck/hunspell/src/csutil.hxx
+index 362fadf..8b38b64 100644
+--- a/extensions/spellcheck/hunspell/src/csutil.hxx
++++ b/extensions/spellcheck/hunspell/src/csutil.hxx
+@@ -81,6 +81,7 @@
+ #include <cassert>
+ #include <cstring>
+ #include <algorithm>
++#include <ios>
+ #include "w_char.hxx"
+ #include "htypes.hxx"
+ 

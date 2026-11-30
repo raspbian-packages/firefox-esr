@@ -1,0 +1,49 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+customize-mode-restore-defaults =
+    .label = Configuration par défaut
+customize-mode-menu-and-toolbars-header = Déplacez vos outils favoris vers la barre d’outils ou le menu qui la prolonge.
+customize-mode-overflow-list-title = Menu prolongeant la barre d’outils
+customize-mode-uidensity =
+    .label = Densité
+customize-mode-done =
+    .label = Terminé
+customize-mode-toolbars =
+    .label = Barres d’outils
+customize-mode-titlebar =
+    .label = Barre de titre
+customize-mode-uidensity-menu-touch =
+    .label = Tactile
+    .tooltiptext = Tactile
+    .accesskey = T
+customize-mode-uidensity-auto-touch-mode-checkbox =
+    .label = Utiliser le tactile en mode tablette
+customize-mode-overflow-list-description = Faites glisser et déposer les éléments ici pour les garder à portée de main, mais hors de votre barre d’outils…
+customize-mode-uidensity-menu-normal =
+    .label = Normale
+    .tooltiptext = Normale
+    .accesskey = N
+customize-mode-uidensity-menu-compact-unsupported =
+    .label = Compacte (non prise en charge)
+    .tooltiptext = Compacte (non prise en charge)
+    .accesskey = C
+customize-mode-undo-cmd =
+    .label = Annuler
+customize-mode-uidensity-link = Paramètres de densité de la fenêtre
+customize-mode-lwthemes-link-2 = Gérer les thèmes
+customize-mode-lwthemes-link = Gérer les thèmes
+customize-mode-touchbar-cmd =
+    .label = Personnaliser la Touch Bar…
+customize-mode-downloads-button-autohide =
+    .label = Masquer le bouton lorsque la liste est vide
+
+## Labels for the special items that can be added to toolbars in customize mode
+
+customize-mode-toolbarspring =
+    .title = Espace flexible
+customize-mode-toolbarseparator =
+    .title = Séparateur
+customize-mode-toolbarspacer =
+    .title = Espace
