@@ -1,0 +1,492 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+## Chrome
+
+main-context-menu-open-link-new-smart-window =
+    .label = Otvoriť odkaz v novom { -smart-window-brand-name(case: "loc") }
+    .accesskey = I
+appmenuitem-new-ai-window =
+    .label = Nové { -smart-window-brand-name }
+    .value = Nové { -smart-window-brand-name }
+appmenuitem-new-classic-window =
+    .label = Nové klasické okno
+menu-file-new-ai-window =
+    .label = Nové { -smart-window-brand-name }
+menu-file-new-classic-window =
+    .label = Nové klasické okno
+menu-history-chats =
+    .label = Rozhovory
+menu-history-chats-recent =
+    .label = Nedávne rozhovory
+smartwindow-fullpage-heading = { -smart-window-brand-name }
+smartwindow-document-title = Nová karta
+main-context-menu-open-link-new-smart-window-2 =
+    .label = Otvorené v novom { -smart-window-brand-name(case: "loc") }
+    .accesskey = I
+
+## Smart Window Toggle Button
+
+ai-window-toggleview-switch-classic =
+    .label = Klasické okno
+    .value = Klasické okno
+ai-window-toggleview-switch-classic-description =
+    .label = Štandardné prehliadanie
+    .value = Štandardné prehliadanie
+ai-window-toggleview-switch-ai =
+    .label = { -smart-window-brand-name }
+    .value = { -smart-window-brand-name }
+ai-window-toggleview-switch-ai-description =
+    .label = Pýtajte sa počas prehliadania
+    .value = Pýtajte sa počas prehliadania
+ai-window-toggleview-switch-private =
+    .label = Súkromné okno
+ai-window-toggleview-open-private =
+    .label = Otvoriť nové súkromné okno
+ai-window-toggleview-status-label-active = { -smart-window-brand-name }
+ai-window-toggleview-status-label-inactive = Klasické okno
+toolbar-switcher-customizable-label-v2 =
+    .label = Prepínač { -smart-window-brand-name(case: "gen") }
+    .tooltiptext = Prepínajte medzi inteligentnými a klasickými oknami
+
+## Input CTA
+
+aiwindow-input-cta-submit-label-chat = Opýtať sa
+aiwindow-input-cta-submit-label-navigate = Prejsť
+aiwindow-input-cta-submit-label-search = Hľadať
+aiwindow-input-cta-submit-label-stop = Zastaviť
+# Text announced to screen readers when response generation starts.
+aiwindow-generation-started-announcement = Generovanie odpovede sa začalo
+aiwindow-input-cta-menu-label-chat = Opýtať sa
+aiwindow-input-cta-menu-label-navigate = Prejsť na stránku
+# $searchEngineName (string) - The name of the default search engine
+aiwindow-input-cta-menu-label-search = Hľadať pomocou { $searchEngineName }
+aiwindow-input-cta-menu-label-search-with = Hľadať pomocou…
+aiwindow-input-cta-search-submenu-header = Hľadať
+aiwindow-input-cta-stop-button =
+    .aria-label = Zastaviť generovanie odpovede
+    .title = Zastaviť odpoveď
+
+## Smartbar
+
+smartbar-placeholder =
+    .placeholder = Opýtajte sa, vyhľadajte alebo zadajte URL adresu
+smartbar-placeholder-hint-1 = Nedávne karty označíte použitím @…
+smartbar-placeholder-hint-2 = Opýtajte sa čokoľvek…
+smartbar-placeholder-hint-3 = Zadajte webovú adresu…
+smartbar-placeholder-hint-4 = Vyhľadať na webe…
+
+## Mentions
+
+smartbar-mention-typing-placeholder = Označiť kartu alebo stránku
+smartbar-mentions-list-no-results-label = Neboli nájdené žiadne výsledky
+smartbar-mentions-list-tab-groups-label = Nedávne skupiny
+smartbar-mentions-list-recent-tabs-label = Nedávne karty
+
+## Context mentions menu toggle button
+
+smartbar-context-menu-button =
+    .aria-label = Pridať kartu alebo stránku
+    .tooltiptext = Pridať kartu alebo stránku
+
+## Website Chip
+
+aiwindow-website-chip-placeholder = Označiť kartu alebo stránku
+aiwindow-website-chip-history-deleted = História bola vymazaná
+aiwindow-website-chip-remove-button =
+    .aria-label = Odstrániť
+
+## Firstrun onboarding
+
+aiwindow-firstrun-title = Víta vás { -smart-window-brand-name(case: "acc") }
+aiwindow-firstrun-model-title-v2 = Na začiatok si vyberte model
+aiwindow-firstrun-model-subtitle-v2 = Každý model vám môže pomôcť zhrnúť, porovnať a preskúmať všetky vaše karty. Prepínať medzi nimi môžete kedykoľvek.
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-fast-label-v2 = Rýchly: { $shortName }
+aiwindow-firstrun-model-fast-body-v2 = Najlepší pre rýchle odpovede, keď sa ponáhľate
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-flexible-label = Flexibilný: { $shortName }
+aiwindow-firstrun-model-flexible-body = Vhodný na rozmanité úlohy
+# Recommended represents the chat brand and model we recommend for users. Only affects European users.
+aiwindow-firstrun-model-recommended = Odporúčaný
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-personal-label-v2 = Osobný: { $shortName }
+aiwindow-firstrun-model-personal-body-v2 = Vytvorený na personalizovanú pomoc vo všetkých jazykoch
+aiwindow-firstrun-button = Poďme na to
+aiwindow-firstrun-back-button = Naspäť
+aiwindow-firstrun-next-button = Ďalej
+
+## These are labels describing model types in the smartbar model select.
+
+aiwindow-input-model-select-button-label-fast = Rýchly
+aiwindow-input-model-select-button-label-allpurpose = Flexibilný
+aiwindow-input-model-select-button-label-personal = Osobný
+aiwindow-input-model-select-button-label-custom = Vlastný
+# Auto lets Smart Window pick the model for each request.
+aiwindow-input-model-select-button-label-auto = Automatický
+aiwindow-input-model-select-default-badge =
+    .label = Predvolený
+    .title = Označený predvolený model
+# Badge next to the Auto model in the smartbar model select, shown when Auto
+# isn't the default model.
+aiwindow-input-model-select-recommended-badge =
+    .label = Odporúčaný
+    .title = Odporúčaný model
+aiwindow-input-model-select-settings-link = Nastavenia modelu
+
+## Descriptions shown under each model in the smartbar model select when the
+## Auto model is offered.
+
+aiwindow-input-model-select-auto-description = { -smart-window-brand-name } zvolí najvhodnejší model pre vašu úlohu
+aiwindow-input-model-select-fast-description = Rýchle odpovede, keď sa ponáhľate
+aiwindow-input-model-select-flexible-description = Vhodný na rozmanité úlohy
+aiwindow-input-model-select-personal-description = Vhodný na rozhovory a prehliadanie webu vo viacerých jazykoch
+
+## Firstrun memories onboarding
+
+aiwindow-firstrun-memories-title = Užitočnejšie odpovede, podľa vašich predstáv
+aiwindow-firstrun-memories-subtitle = { -smart-window-brand-name } sa dokáže učiť z vašich rozhovorov, prehliadania alebo oboch faktorov a vytvárať si spomienky. Tieto postupom času robia odpovede užitočnejšími.
+aiwindow-firstrun-memories-conversation-title = Udržujte rozhovory živé
+aiwindow-firstrun-memories-conversation-body = Učenie sa z rozhovorov znamená, že sa budete musieť menej opakovať.
+aiwindow-firstrun-memories-relevance-title = Relevantnejšie odpovede
+aiwindow-firstrun-memories-relevance-body = Učenie sa z prehliadania poskytuje { -smart-window-brand-name(case: "dat") } širší obraz.
+aiwindow-firstrun-memories-privacy-title = Súkromie už v návrhu
+aiwindow-firstrun-memories-privacy-body = Spomienky sú uložené v tomto zariadení. Kedykoľvek ich môžete vymazať alebo vypnúť.
+aiwindow-firstrun-memories-choose-label = Vyberte, z čoho sa { -smart-window-brand-name(case: "acc") } učí
+aiwindow-firstrun-memories-checkbox-chats = Rozhovory v { -smart-window-brand-name(case: "loc") }
+aiwindow-firstrun-memories-checkbox-browsing = Prehliadanie vo { -brand-product-name(case: "loc") }
+aiwindow-firstrun-memories-update-settings = Zmenu vykonáte kedykoľvek v nastaveniach.
+aiwindow-firstrun-memories-no-create = Rozumiem. { -smart-window-brand-name } nevytvára spomienky. Kedykoľvek je to možné zmeniť v nastaveniach.
+
+## Firstrun set as default onboarding
+
+aiwindow-firstrun-default-title = Urobte si { -smart-window-brand-name(case: "acc") } svojim obľúbeným nástrojom
+aiwindow-firstrun-default-subtitle = Prehliadajte, vyhľadávajte a pýtajte sa na jednom mieste. Súkromné aj klasické okná môžete stále otvárať, kedykoľvek chcete.
+aiwindow-firstrun-default-checkbox-label = { -brand-product-name(case: "acc") } vždy otvárať v { -smart-window-brand-name(case: "loc") }
+aiwindow-firstrun-default-checkbox-description = Zmeniť to môžete kedykoľvek v nastaveniach
+
+## Ask Toolbar Button
+
+smartwindow-ask-button =
+    .label = Opýtať sa
+
+## Memories toggle button
+
+aiwindow-memories-on =
+    .aria-label = Spomienky zapnuté
+    .tooltiptext = V odpovediach používať spomienky, ak sú užitočné
+aiwindow-memories-off =
+    .aria-label = Spomienky vypnuté
+    .tooltiptext = V odpovediach nepoužívať spomienky
+
+## New Chat Button
+
+aiwindow-new-chat =
+    .aria-label = Nový rozhovor
+    .tooltiptext = Nový rozhovor
+
+## Close Sidebar Button
+
+aiwindow-close-sidebar =
+    .aria-label = Zavrieť
+    .tooltiptext = Zavrieť
+
+## Chat History Menu
+## The menu opened from the "..." button next to the new chat button. Its main
+## view links to the chat history subview and Smart Window settings; the chat
+## history subview lists recent chats and a shortcut to all chats.
+
+aiwindow-history-menu =
+    .aria-label = Ďalšie možnosti
+    .tooltiptext = Ďalšie možnosti
+aiwindow-history-menu-chat-history = História rozhovorov
+aiwindow-history-menu-back =
+    .aria-label = Naspäť
+    .tooltiptext = Naspäť
+aiwindow-history-menu-view-all-chats = Zobraziť všetky rozhovory
+aiwindow-history-menu-settings = Nastavenia { -smart-window-brand-name(case: "gen", plural-form: "true") }
+
+## Fullpage top actions
+## Labeled buttons shown at the top of the fullpage Smart Window.
+
+aiwindow-fullpage-new-chat =
+    .label = Nový rozhovor
+aiwindow-fullpage-chat-history =
+    .label = História rozhovorov
+# "More" is the label for a button that opens a menu of additional Smart Window
+# options (currently Smart Window settings) — i.e. "more actions/options", not
+# more content or more chat history.
+aiwindow-fullpage-more =
+    .label = Ďalšie
+    .title = Ďalšie
+
+## Sign out dialog
+
+fxa-signout-dialog-body-aiwindow = Synchronizované údaje zostanú vo vašom účte. Otvorením { -smart-window-brand-name(case: "gen", plural-form: "true") } prepnete na klasické okná.
+
+## Smart Window Toggle Button (in-page)
+
+smartwindow-switch-to-smart-window = Prepnúť na { -smart-window-brand-name(case: "acc") }
+
+## Fullpage Footer Actions
+
+smartwindow-footer-chats =
+    .aria-label = Rozhovory
+    .label = Rozhovory
+    .tooltiptext = Rozhovory
+smartwindow-footer-history =
+    .aria-label = História
+    .label = História
+    .tooltiptext = História
+
+## Disclaimer
+## Text displayed to user to warn user about potential mistakes.
+
+smartwindow-disclaimer = Umelá inteligencia môže robiť chyby.
+
+## FirefoxView Chats
+## Chats in this context refers to chats saved from the Smart Window Assistant
+
+firefoxview-chats-nav = Rozhovory
+    .title = Rozhovory
+firefoxview-chats-header = Rozhovory
+firefoxview-chat-context-delete = Odstrániť z rozhovorov
+    .accesskey = d
+# Placeholder for the input field to search in open tabs ("search" is a verb).
+firefoxview-search-text-box-chats =
+    .placeholder = Hľadať v rozhovoroch
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-chat-date-today = Dnes – { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-yesterday = Včera – { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+## Message displayed in Firefox View when the user has no chat data
+
+firefoxview-chats-empty-header = Naspäť na rozhovory
+firefoxview-chats-empty-description = Pri používaní { -smart-window-brand-name(case: "gen", plural-form: "true") } sa vaše rozhovory budú ukladať sem.
+
+## Count displayed in fxview chat search results
+
+firefoxview-search-chat-results-count =
+    { $count ->
+        [one] { $count } rozhovor
+        [few] { $count } rozhovory
+        [many] { $count } rozhovorov
+       *[other] { $count } rozhovorov
+    }
+
+## Clear browsing data dialog
+
+item-history-downloads-and-chat =
+    .label = História prehliadania, sťahovania a rozhovorov
+    .accesskey = H
+item-history-downloads-and-chat-description = Vymaže históriu stránok, sťahovaní a rozhovorov
+
+## Natural Language Interactions
+
+smart-window-confirm-select-all =
+    .aria-label = Vybrať všetko
+    .label = Vybrať všetko
+smart-window-confirm-deselect-all =
+    .aria-label = Zrušiť výber
+    .label = Zrušiť výber
+smart-window-close-confirm =
+    .aria-label = Zrušiť žiadosť a zavrieť
+    .tooltiptext = Zrušiť žiadosť a zavrieť
+smart-window-confirm-close-tab = Zavrieť
+# Variables
+#   $count (number) - Number of tabs to close
+smart-window-confirm-close-tabs =
+    { $count ->
+        [one] Zavrieť { $count } kartu
+        [few] Zavrieť { $count } karty
+        [many] Zavrieť { $count } kariet
+       *[other] Zavrieť { $count } kariet
+    }
+
+## Natural Language action callouts
+
+# Shown after the Smart Window closes the user’s current tab in response to a
+# natural language prompt action, anchored to the toolbar menu button.
+smartwindow-close-tab-callout-title = Karta bola zavretá
+smartwindow-close-tab-callout-subtitle = Karty môžete kedykoľvek znova otvoriť z histórie.
+
+## Smart Window new tab promo
+
+smart-window-default-promo-heading = Nastaviť { -smart-window-brand-name(case: "acc") } ako predvolené?
+smart-window-default-promo-message = { -brand-short-name } sa vždy otvorí v { -smart-window-brand-name(case: "loc") }.
+smart-window-default-promo-primary-button = Nastaviť ako predvolené
+smart-window-default-promo-additional-button = Teraz nie
+
+## Feedback modal
+
+aiwindow-feedback-modal-title = Zdieľať spätnú väzbu
+aiwindow-feedback-what-worked-well = Čo fungovalo dobre? Žiadne osobné údaje, prosím.
+aiwindow-feedback-choose-any = Zvoľte všetky položky, ktoré platia
+aiwindow-feedback-add-details = Ak chcete, doplňte podrobnosti. Žiadne osobné údaje, prosím.
+aiwindow-feedback-disclaimer = Odoslaním zdieľate svoju spätnú väzbu a tento rozhovor, aby ste pomohli { -brand-shorter-name(case: "dat") } vylepšiť { -smart-window-brand-name(case: "gen", plural-form: "true") }. Vaše ostatné rozhovory zostanú súkromné. <a data-l10n-name="learn-more">Ďalšie informácie</a>
+aiwindow-feedback-submit = Odoslať
+aiwindow-feedback-cancel = Zrušiť
+aiwindow-feedback-reason-incorrect-or-misleading = Nesprávne alebo zavádzajúce
+aiwindow-feedback-reason-doesnt-address-my-request = Nevedel vyriešiť moju žiadosť
+aiwindow-feedback-reason-lacks-personalization = Chýba personalizácia alebo kontext
+aiwindow-feedback-reason-performance-or-usability = Problém s výkonom alebo použiteľnosťou
+aiwindow-feedback-reason-harmful-or-offensive = Škodlivé alebo urážlivé
+aiwindow-feedback-reason-other = Iné
+aiwindow-feedback-preview-report = Zobraziť podrobnosti o rozhovore
+aiwindow-feedback-preview-report-with-page = Zobraziť podrobnosti o stránke a rozhovore
+aiwindow-feedback-include-page-content = Zdieľať stránky uvedené v tomto rozhovore
+
+## Smart Window ai-chat-grid
+
+aiwindow-ai-chat-grid-view-controls =
+    .aria-label = Prepnúť rozloženie zobrazenia
+aiwindow-ai-chat-grid-list-view =
+    .aria-label = Prepínanie režimu: Zobrazenie zoznamu
+    .tooltiptext = Zobrazenie zoznamu
+aiwindow-ai-chat-grid-grid-view =
+    .aria-label = Prepínanie režimu: Zobrazenie mriežky
+    .tooltiptext = Zobrazenie mriežky
+
+## Smart Window new-tab conversation starters
+## These are short suggested user queries used to prompt the AI assistant when clicked on.
+## They then become the first message in the conversation.
+## When localizing, please write them as short instructions a user would give to an assistant.
+## They should also be concise and direct, but not at the expense of losing meaning.
+
+aiwindow-starter-writing-first-draft = Napíš prvý návrh
+aiwindow-starter-writing-improve = Vylepši text
+aiwindow-starter-writing-proofread = Skontroluj správu
+aiwindow-starter-planning-simplify = Zjednoduš tému
+aiwindow-starter-planning-brainstorm = Ponúkni nápady
+aiwindow-starter-planning-plan = Pomôž vytvoriť plán
+aiwindow-starter-browsing-history = Vyhľadaj karty v histórii
+aiwindow-starter-browsing-summarize = Vytvor súhrn kariet
+aiwindow-starter-browsing-compare = Porovnaj karty
+
+## Conversation Starter Scroll Buttons
+## Scrolls the conversation-starter pill row toward its start/end.
+
+aiwindow-starter-scroll-start =
+    .aria-label = Posunúť späť
+    .tooltiptext = Posunúť späť
+aiwindow-starter-scroll-end =
+    .aria-label = Posunúť dopredu
+    .tooltiptext = Posunúť dopredu
+# Dismisses a "pick up where you left off" resume-activity suggestion pill.
+# Variables:
+#   $text (String) - The suggestion headline being dismissed
+aiwindow-starter-dismiss =
+    .aria-label = Zavrieť { $text }
+    .title = Zavrieť { $text }
+
+## Single-page onboarding
+
+# The line break is intentional and is preserved when displayed.
+smartwindow-onboarding-welcome-subtitle =
+    Pomáha vám zvládnuť všetko potrebné.
+    Plánujte, porovnávajte, objavujte a oveľa viac.
+smartwindow-onboarding-title = Prispôsobte si ho podľa seba
+smartwindow-onboarding-subtitle = Prispôsobte si { -smart-window-brand-name(case: "acc") } podľa seba. Nastavenia môžete kedykoľvek zmeniť.
+smartwindow-onboarding-model-label = Zvoľte si model umelej inteligencie
+smartwindow-onboarding-model-description = Model zabezpečuje rozhovory a vykonávanie akcií v { -smart-window-brand-name(case: "loc", plural-form: "true") }.
+smartwindow-onboarding-model-auto = Automatický
+# Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
+smartwindow-onboarding-model-recommended = Odporúčaný
+smartwindow-onboarding-model-auto-description = { -smart-window-brand-name } zvolí najvhodnejší model pre vašu úlohu
+smartwindow-onboarding-model-mistral-description = Vhodný na rozhovory a prehliadanie webu vo viacerých jazykoch
+smartwindow-onboarding-model-gemini-description = Rýchle odpovede, keď sa ponáhľate
+smartwindow-onboarding-memories-label = Vyberte, ako vás má { -smart-window-brand-name } spoznávať
+smartwindow-onboarding-memories-description = { -smart-window-brand-name } sa môže učiť z rozhovorov, prehliadania alebo z oboch a vytvárať si tak spomienky. Postupne ich využíva na prispôsobenie vášho používateľského zážitku.
+smartwindow-onboarding-memories-both = Rozhovory a prehliadanie
+smartwindow-onboarding-memories-browsing = Len prehliadanie
+smartwindow-onboarding-memories-chats = Len rozhovory
+smartwindow-onboarding-memories-none = Nezískavať poznatky z aktivity
+smartwindow-onboarding-memories-both-description = Rozhovory v { -smart-window-brand-name(case: "loc") }, prehliadanie vo { -brand-short-name(case: "loc") }
+smartwindow-onboarding-memories-browsing-description = Prehliadanie vo { -brand-short-name(case: "loc") }
+smartwindow-onboarding-memories-chats-description = Rozhovory v { -smart-window-brand-name(case: "loc") }
+smartwindow-onboarding-memories-none-description = Zobrazí sa vám menej návrhov na mieru a možno budete musieť v jednotlivých rozhovoroch opakovať rovnaké informácie.
+smartwindow-onboarding-default-window =
+    .description = Použije sa pri spustení { -brand-short-name(case: "gen") }, jeho reštartovaní alebo otváraní odkazov z iných aplikácií.
+    .label = Spúsťať v { -smart-window-brand-name(case: "loc") }
+smartwindow-onboarding-save =
+    .label = Uložiť a pokračovať
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = Vyplniť zo zdrojov
+ai-smart-form-fill-autocomplete-loading = Načítava sa
+ai-smart-form-fill-autocomplete-sources-label = Vyplniť zo zdrojov
+ai-smart-form-fill-autocomplete-choose-tabs = Ak chcete získať návrhy automatického dopĺňania, otvorte alebo vyberte stránky súvisiace s týmto formulárom
+ai-smart-form-fill-autocomplete-open-tabs = Otvorte stránky súvisiace s týmto formulárom a získajte návrhy na automatické dopĺňanie
+ai-smart-form-fill-close-review-button =
+    .label = Zavrieť
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } karta
+        [few] { $tabs } karty
+       *[other] { $tabs } kariet
+    }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = Upraviť zdroje
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = Úprava zdrojov
+ai-smart-form-fill-suggested-tabs-heading = Navrhované karty
+ai-smart-form-fill-other-tabs-heading = Ostatné karty
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = Prepnúť výber karty “{ $tabTitle }”
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Zrušiť
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Hotovo
+ai-smart-form-fill-fill-form-button =
+    .label = Vyplniť formulár
+ai-smart-form-fill-review-heading = Kontrola návrhov
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] Našli sme návrhy pre { $count } položku. Nesprávne návrhy upravte alebo odstráňte.
+        [few] Našli sme návrhy pre { $count } položky. Nesprávne návrhy upravte alebo odstráňte.
+       *[other] Našli sme návrhy pre { $count } položiek. Nesprávne návrhy upravte alebo odstráňte.
+    }
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Položka
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = Prejsť na posledný návrh
+    .tooltiptext = Prejsť na koniec
+ai-smart-form-fill-cancel-review-button =
+    .label = Zrušiť
+ai-smart-form-fill-finding-suggestions = Vyhľadávajú sa návrhy
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = Zastaviť vyhľadávanie návrhov
+ai-smart-form-fill-success-heading = Formulár bol vyplnený návrhmi
+ai-smart-form-fill-success-description = Pred odoslaním formulár skontrolujte a doplňte všetky nevyplnené polia.
+ai-smart-form-fill-no-changes-heading = Do formulára sa nič nepridalo
+ai-smart-form-fill-no-changes-description = Niektoré polia sa mohli zmeniť alebo už boli vyplnené. Ak to chcete skúsiť znova, vymažte obsah poľa, označte ho a potom vyberte možnosť Vyplniť zo zdrojov.
+ai-smart-form-fill-no-suggestions-heading = Neboli nájdené žiadne návrhy
+ai-smart-form-fill-no-suggestions-description = Tento formulár sa nám nepodarilo načítať ani nájsť vhodné zhody vo vašich zdrojoch. Skúste použiť iné zdroje.
+ai-smart-form-fill-error-try-again-heading = Návrhy sa do formulára nepridali
+ai-smart-form-fill-error-try-again-description = Niečo sa pokazilo. Skúste návrhy pridať znova.
+ai-smart-form-fill-error-heading = Návrhy sa nepodarilo pridať
+ai-smart-form-fill-error-description = Niečo sa pokazilo. Ak to chcete skúsiť znova, označte pole formulára a zvoľte Vyplniť zo zdrojov.
+ai-smart-form-fill-try-again-button =
+    .label = Skúsiť znova
