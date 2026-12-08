@@ -1,0 +1,470 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+## Chrome
+
+main-context-menu-open-link-new-smart-window =
+    .label = 用新{ -smart-window-brand-name }開啟鏈結
+    .accesskey = S
+appmenuitem-new-ai-window =
+    .label = 開新{ -smart-window-brand-name }
+    .value = 開新{ -smart-window-brand-name }
+appmenuitem-new-classic-window =
+    .label = 新增傳統視窗
+menu-file-new-ai-window =
+    .label = 開新{ -smart-window-brand-name }
+menu-file-new-classic-window =
+    .label = 新增傳統視窗
+menu-history-chats =
+    .label = 聊天紀錄
+menu-history-chats-recent =
+    .label = 近期聊天紀錄
+smartwindow-fullpage-heading = { -smart-window-brand-name }
+smartwindow-document-title = 新分頁
+main-context-menu-open-link-new-smart-window-2 =
+    .label = 用新 { -smart-window-brand-name }開啟
+    .accesskey = S
+
+## Smart Window Toggle Button
+
+ai-window-toggleview-switch-classic =
+    .label = 傳統視窗
+    .value = 傳統視窗
+ai-window-toggleview-switch-classic-description =
+    .label = 標準瀏覽模式
+    .value = 標準瀏覽模式
+ai-window-toggleview-switch-ai =
+    .label = { -smart-window-brand-name }
+    .value = { -smart-window-brand-name }
+ai-window-toggleview-switch-ai-description =
+    .label = 一邊上網一邊詢問
+    .value = 一邊上網一邊詢問
+ai-window-toggleview-switch-private =
+    .label = 隱私視窗
+ai-window-toggleview-open-private =
+    .label = 開新隱私視窗
+ai-window-toggleview-status-label-active = { -smart-window-brand-name }
+ai-window-toggleview-status-label-inactive = 傳統視窗
+toolbar-switcher-customizable-label-v2 =
+    .label = { -smart-window-brand-name } 切換器
+    .tooltiptext = 切換智慧視窗與經典視窗
+
+## Input CTA
+
+aiwindow-input-cta-submit-label-chat = 詢問
+aiwindow-input-cta-submit-label-navigate = 衝！
+aiwindow-input-cta-submit-label-search = 搜尋
+aiwindow-input-cta-submit-label-stop = 停止
+# Text announced to screen readers when response generation starts.
+aiwindow-generation-started-announcement = 已開始產生回應
+aiwindow-input-cta-menu-label-chat = 詢問
+aiwindow-input-cta-menu-label-navigate = 前往網站
+# $searchEngineName (string) - The name of the default search engine
+aiwindow-input-cta-menu-label-search = 使用 { $searchEngineName } 搜尋
+aiwindow-input-cta-menu-label-search-with = 使用其他引擎搜尋…
+aiwindow-input-cta-search-submenu-header = 搜尋
+aiwindow-input-cta-stop-button =
+    .aria-label = 停止產生回應
+    .title = 停止回應
+
+## Smartbar
+
+smartbar-placeholder =
+    .placeholder = 詢問、搜尋或輸入網址
+smartbar-placeholder-hint-1 = 使用 @ 提及近期分頁…
+smartbar-placeholder-hint-2 = 問任何問題…
+smartbar-placeholder-hint-3 = 輸入網址…
+smartbar-placeholder-hint-4 = 搜尋 Web…
+
+## Mentions
+
+smartbar-mention-typing-placeholder = 為分頁或網站加上標籤
+smartbar-mentions-list-no-results-label = 找不到結果
+smartbar-mentions-list-tab-groups-label = 最近的群組
+smartbar-mentions-list-recent-tabs-label = 近期的分頁
+
+## Context mentions menu toggle button
+
+smartbar-context-menu-button =
+    .aria-label = 新增分頁或網站
+    .tooltiptext = 新增分頁或網站
+
+## Website Chip
+
+aiwindow-website-chip-placeholder = 為分頁或網站加上標籤
+aiwindow-website-chip-history-deleted = 已刪除瀏覽紀錄
+aiwindow-website-chip-remove-button =
+    .aria-label = 移除
+
+## Firstrun onboarding
+
+aiwindow-firstrun-title = 歡迎使用{ -smart-window-brand-name }
+aiwindow-firstrun-model-title-v2 = 挑選模型開始使用
+aiwindow-firstrun-model-subtitle-v2 = 每套模型都可以幫助您在分頁間進行摘要、比對、探索。可隨時切換。
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-fast-label-v2 = 快速：{ $shortName }
+aiwindow-firstrun-model-fast-body-v2 = 最適合用來快問快答
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-flexible-label = 靈活：{ $shortName }
+aiwindow-firstrun-model-flexible-body = 準備好接受各種類型工作
+# Recommended represents the chat brand and model we recommend for users. Only affects European users.
+aiwindow-firstrun-model-recommended = 推薦
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-personal-label-v2 = 個人化：{ $shortName }
+aiwindow-firstrun-model-personal-body-v2 = 為不同語言的個人化輔助而打造
+aiwindow-firstrun-button = 出發吧！
+aiwindow-firstrun-back-button = 上一步
+aiwindow-firstrun-next-button = 下一步
+
+## These are labels describing model types in the smartbar model select.
+
+aiwindow-input-model-select-button-label-fast = 快速
+aiwindow-input-model-select-button-label-allpurpose = 靈活
+aiwindow-input-model-select-button-label-personal = 個人化
+aiwindow-input-model-select-button-label-custom = 自訂
+# Auto lets Smart Window pick the model for each request.
+aiwindow-input-model-select-button-label-auto = 自動
+aiwindow-input-model-select-default-badge =
+    .label = 預設
+    .title = 選擇的預設模型
+# Badge next to the Auto model in the smartbar model select, shown when Auto
+# isn't the default model.
+aiwindow-input-model-select-recommended-badge =
+    .label = 推薦
+    .title = 推薦模型
+aiwindow-input-model-select-settings-link = 模型選項
+
+## Descriptions shown under each model in the smartbar model select when the
+## Auto model is offered.
+
+aiwindow-input-model-select-auto-description = { -smart-window-brand-name }會挑選最適合您任務的模型
+aiwindow-input-model-select-fast-description = 最適合用來快問快答
+aiwindow-input-model-select-flexible-description = 準備好接受各種類型工作
+aiwindow-input-model-select-personal-description = 若您會使用多種語言聊天與瀏覽網頁，這個最適合您
+
+## Firstrun memories onboarding
+
+aiwindow-firstrun-memories-title = 符合您的喜好，更有幫助的回答
+aiwindow-firstrun-memories-subtitle = { -smart-window-brand-name }可從您的聊天內容、上網紀錄或兩者來建立記憶。久而久之，它們可讓回覆結果對您更有幫助。
+aiwindow-firstrun-memories-conversation-title = 讓對話繼續
+aiwindow-firstrun-memories-conversation-body = 從聊天內容學習，就代表您可以減少重複說明。
+aiwindow-firstrun-memories-relevance-title = 更多相關回覆
+aiwindow-firstrun-memories-relevance-body = 從上網紀錄學習，可讓{ -smart-window-brand-name }更加了解全貌。
+aiwindow-firstrun-memories-privacy-title = 從設計就保護隱私
+aiwindow-firstrun-memories-privacy-body = 記憶只儲存於此裝置中，可隨時刪除或關閉。
+aiwindow-firstrun-memories-choose-label = 選擇{ -smart-window-brand-name }可從哪些來源學習
+aiwindow-firstrun-memories-checkbox-chats = { -smart-window-brand-name }中的聊天功能
+aiwindow-firstrun-memories-checkbox-browsing = 使用 { -brand-product-name } 瀏覽的內容
+aiwindow-firstrun-memories-update-settings = 可隨時到設定中更新。
+aiwindow-firstrun-memories-no-create = 知道了，{ -smart-window-brand-name }不會建立記憶。可隨時到設定當中更新偏好。
+
+## Firstrun set as default onboarding
+
+aiwindow-firstrun-default-title = 將 { -smart-window-brand-name }設為您的預設瀏覽模式
+aiwindow-firstrun-default-subtitle = 在同一處上網、搜尋、問問題。需要時您還是可以開啟隱私或傳統視窗。
+aiwindow-firstrun-default-checkbox-label = 總是在 { -brand-product-name } 使用{ -smart-window-brand-name }
+aiwindow-firstrun-default-checkbox-description = 可隨時到設定中切換。
+
+## Ask Toolbar Button
+
+smartwindow-ask-button =
+    .label = 詢問
+
+## Memories toggle button
+
+aiwindow-memories-on =
+    .aria-label = 開啟記憶功能
+    .tooltiptext = 有幫助的話就在回應中使用記憶內容
+aiwindow-memories-off =
+    .aria-label = 關閉記憶功能
+    .tooltiptext = 不在回應中使用記憶內容
+
+## New Chat Button
+
+aiwindow-new-chat =
+    .aria-label = 新增聊天對話
+    .tooltiptext = 新增聊天對話
+
+## Close Sidebar Button
+
+aiwindow-close-sidebar =
+    .aria-label = 關閉
+    .tooltiptext = 關閉
+
+## Chat History Menu
+## The menu opened from the "..." button next to the new chat button. Its main
+## view links to the chat history subview and Smart Window settings; the chat
+## history subview lists recent chats and a shortcut to all chats.
+
+aiwindow-history-menu =
+    .aria-label = 更多選項
+    .tooltiptext = 更多選項
+aiwindow-history-menu-chat-history = 聊天紀錄
+aiwindow-history-menu-back =
+    .aria-label = 返回
+    .tooltiptext = 返回
+aiwindow-history-menu-view-all-chats = 檢視所有聊天記錄
+aiwindow-history-menu-settings = { -smart-window-brand-name }設定
+
+## Fullpage top actions
+## Labeled buttons shown at the top of the fullpage Smart Window.
+
+aiwindow-fullpage-new-chat =
+    .label = 新增聊天對話
+aiwindow-fullpage-chat-history =
+    .label = 聊天紀錄
+# "More" is the label for a button that opens a menu of additional Smart Window
+# options (currently Smart Window settings) — i.e. "more actions/options", not
+# more content or more chat history.
+aiwindow-fullpage-more =
+    .label = 更多
+    .title = 更多
+
+## Sign out dialog
+
+fxa-signout-dialog-body-aiwindow = 已同步的資料仍會保留於您的帳號中。目前開啟的{ -smart-window-brand-name(plural-form: "true") }將切換至傳統視窗。
+
+## Smart Window Toggle Button (in-page)
+
+smartwindow-switch-to-smart-window = 切換至{ -smart-window-brand-name }
+
+## Fullpage Footer Actions
+
+smartwindow-footer-chats =
+    .aria-label = 聊天紀錄
+    .label = 聊天紀錄
+    .tooltiptext = 聊天紀錄
+smartwindow-footer-history =
+    .aria-label = 瀏覽紀錄
+    .label = 瀏覽紀錄
+    .tooltiptext = 瀏覽紀錄
+
+## Disclaimer
+## Text displayed to user to warn user about potential mistakes.
+
+smartwindow-disclaimer = AI 可能會出錯。
+
+## FirefoxView Chats
+## Chats in this context refers to chats saved from the Smart Window Assistant
+
+firefoxview-chats-nav = 聊天紀錄
+    .title = 聊天紀錄
+firefoxview-chats-header = 聊天紀錄
+firefoxview-chat-context-delete = 從聊天紀錄刪除
+    .accesskey = D
+# Placeholder for the input field to search in open tabs ("search" is a verb).
+firefoxview-search-text-box-chats =
+    .placeholder = 搜尋聊天紀錄
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-chat-date-today = 今天 - { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-yesterday = 昨天 - { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+## Message displayed in Firefox View when the user has no chat data
+
+firefoxview-chats-empty-header = 回到您的聊天紀錄
+firefoxview-chats-empty-description = 隨您使用{ -smart-window-brand-name }，聊天內容將儲存於此處。
+
+## Count displayed in fxview chat search results
+
+firefoxview-search-chat-results-count = { $count } 筆聊天
+
+## Clear browsing data dialog
+
+item-history-downloads-and-chat =
+    .label = 瀏覽、下載與聊天紀錄
+    .accesskey = B
+item-history-downloads-and-chat-description = 清除網站、下載與聊天紀錄
+
+## Natural Language Interactions
+
+smart-window-confirm-select-all =
+    .aria-label = 選擇全部
+    .label = 選擇全部
+smart-window-confirm-deselect-all =
+    .aria-label = 取消選擇全部
+    .label = 取消選擇全部
+smart-window-close-confirm =
+    .aria-label = 取消請求並關閉
+    .tooltiptext = 取消請求並關閉
+smart-window-confirm-close-tab = 關閉
+# Variables
+#   $count (number) - Number of tabs to close
+smart-window-confirm-close-tabs = 關閉 { $count } 個分頁
+
+## Natural Language action callouts
+
+# Shown after the Smart Window closes the user’s current tab in response to a
+# natural language prompt action, anchored to the toolbar menu button.
+smartwindow-close-tab-callout-title = 已關閉分頁
+smartwindow-close-tab-callout-subtitle = 可隨時在瀏覽紀錄重新開啟分頁。
+
+## Smart Window new tab promo
+
+smart-window-default-promo-heading = 要將{ -smart-window-brand-name }設為您的預設瀏覽模式嗎？
+smart-window-default-promo-message = { -brand-short-name } 將每次都使用{ -smart-window-brand-name }模式開啟。
+smart-window-default-promo-primary-button = 設為預設
+smart-window-default-promo-additional-button = 現在不要
+
+## Feedback modal
+
+aiwindow-feedback-modal-title = 分享意見回饋
+aiwindow-feedback-what-worked-well = 什麼地方做得好？請不要列入個人資料。
+aiwindow-feedback-choose-any = 請選擇適用項目
+aiwindow-feedback-add-details = 越詳細越好，但請不要列入個人資料。
+aiwindow-feedback-disclaimer = 送出您的意見回饋與這個聊天內容，即可幫助 { -brand-shorter-name } 改進{ -smart-window-brand-name }功能。您其他的聊天內容仍會保持隱私不送出。<a data-l10n-name="learn-more">更多資訊</a>
+aiwindow-feedback-submit = 送出
+aiwindow-feedback-cancel = 取消
+aiwindow-feedback-reason-incorrect-or-misleading = 不正確或有誤導性
+aiwindow-feedback-reason-doesnt-address-my-request = 未處理我的要求
+aiwindow-feedback-reason-lacks-personalization = 缺少個人化或脈絡資訊
+aiwindow-feedback-reason-performance-or-usability = 效能或易用性問題
+aiwindow-feedback-reason-harmful-or-offensive = 有害或冒犯人
+aiwindow-feedback-reason-other = 其他
+aiwindow-feedback-preview-report = 檢視聊天內容的詳細資訊
+aiwindow-feedback-preview-report-with-page = 檢視聊天與頁面詳細資訊
+aiwindow-feedback-include-page-content = 分享此聊天中參照到的頁面
+
+## Smart Window ai-chat-grid
+
+aiwindow-ai-chat-grid-view-controls =
+    .aria-label = 切換畫面配置
+aiwindow-ai-chat-grid-list-view =
+    .aria-label = 切換模式：清單檢視
+    .tooltiptext = 清單檢視
+aiwindow-ai-chat-grid-grid-view =
+    .aria-label = 切換模式：格線檢視
+    .tooltiptext = 格線檢視
+
+## Smart Window new-tab conversation starters
+## These are short suggested user queries used to prompt the AI assistant when clicked on.
+## They then become the first message in the conversation.
+## When localizing, please write them as short instructions a user would give to an assistant.
+## They should also be concise and direct, but not at the expense of losing meaning.
+
+aiwindow-starter-writing-first-draft = 撰寫初稿
+aiwindow-starter-writing-improve = 改善寫作
+aiwindow-starter-writing-proofread = 校對訊息
+aiwindow-starter-planning-simplify = 簡化主題
+aiwindow-starter-planning-brainstorm = 發想新點子
+aiwindow-starter-planning-plan = 幫助規劃方案
+aiwindow-starter-browsing-history = 從瀏覽紀錄尋找分頁
+aiwindow-starter-browsing-summarize = 摘要多個分頁的內容
+aiwindow-starter-browsing-compare = 比較分頁
+
+## Conversation Starter Scroll Buttons
+## Scrolls the conversation-starter pill row toward its start/end.
+
+aiwindow-starter-scroll-start =
+    .aria-label = 向上捲動
+    .tooltiptext = 向上捲動
+aiwindow-starter-scroll-end =
+    .aria-label = 向下捲動
+    .tooltiptext = 向下捲動
+# Dismisses a "pick up where you left off" resume-activity suggestion pill.
+# Variables:
+#   $text (String) - The suggestion headline being dismissed
+aiwindow-starter-dismiss =
+    .aria-label = 關閉 { $text }
+    .title = 關閉 { $text }
+
+## Single-page onboarding
+
+# The line break is intentional and is preserved when displayed.
+smartwindow-onboarding-welcome-subtitle =
+    與您一起輕鬆完成各項工作。
+    規劃、比較、探索，還能做得更多。
+smartwindow-onboarding-title = 打造專屬您的體驗
+smartwindow-onboarding-subtitle = 依照您的喜好設定 { -smart-window-brand-name }。您隨時都能到設定再作調整。
+smartwindow-onboarding-model-label = 挑選你的 AI 模型
+smartwindow-onboarding-model-description = 模型是 { -smart-window-brand-name } 聊天與動作功能的核心。
+smartwindow-onboarding-model-auto = 自動
+# Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
+smartwindow-onboarding-model-recommended = 推薦
+smartwindow-onboarding-model-auto-description = { -smart-window-brand-name } 會挑選最適合您任務的模型
+smartwindow-onboarding-model-mistral-description = 若您會使用多種語言聊天與瀏覽網頁，這個最適合您
+smartwindow-onboarding-model-gemini-description = 最適合用來快問快答
+smartwindow-onboarding-memories-label = 選擇 { -smart-window-brand-name } 要如何了解您
+smartwindow-onboarding-memories-description = { -smart-window-brand-name }可從聊天內容、上網紀錄或兩者來建立記憶。久而久之，可透過記憶來個人化您的使用體驗。
+smartwindow-onboarding-memories-both = 聊天與上網
+smartwindow-onboarding-memories-browsing = 僅透過上網過程
+smartwindow-onboarding-memories-chats = 僅透過聊天
+smartwindow-onboarding-memories-none = 不要從使用行為中了解我
+smartwindow-onboarding-memories-both-description = 在 { -smart-window-brand-name }聊天，使用 { -brand-short-name } 瀏覽
+smartwindow-onboarding-memories-browsing-description = 使用 { -brand-short-name } 瀏覽
+smartwindow-onboarding-memories-chats-description = { -smart-window-brand-name }中的聊天功能
+smartwindow-onboarding-memories-none-description = 將減少您看到的個人化建議內容，也可能需要在不同對話中重複提供相關資訊。
+smartwindow-onboarding-default-window =
+    .description = 啟動、重新啟動 { -brand-short-name }，或開啟其他應用程式中的鏈結時使用它。
+    .label = 預設以 { -smart-window-brand-name }啟動
+smartwindow-onboarding-save =
+    .label = 儲存並繼續
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = 從其他來源填寫
+ai-smart-form-fill-autocomplete-loading = 載入中
+ai-smart-form-fill-autocomplete-sources-label = 從其他來源填寫
+ai-smart-form-fill-autocomplete-choose-tabs = 開啟或選擇與此表單相關的頁面，以取得自動填寫建議
+ai-smart-form-fill-autocomplete-open-tabs = 開啟與此表單相關的頁面，以取得自動填寫建議
+ai-smart-form-fill-close-review-button =
+    .label = 關閉
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count = { $tabs } 個分頁
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = 編輯來源
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = 編輯來源
+ai-smart-form-fill-suggested-tabs-heading = 建議的分頁
+ai-smart-form-fill-other-tabs-heading = 其他分頁
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = 切換「{ $tabTitle }」分頁的選擇狀態
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = 取消
+ai-smart-form-fill-accept-tab-select-button =
+    .label = 完成
+ai-smart-form-fill-fill-form-button =
+    .label = 填寫表單
+ai-smart-form-fill-review-heading = 確認建議內容
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description = 已為 { $count } 個欄位產生建議。若內容有誤，可編輯或刪除。
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = 欄位
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = 跳到建議清單底部
+    .tooltiptext = 跳到底部
+ai-smart-form-fill-cancel-review-button =
+    .label = 取消
+ai-smart-form-fill-finding-suggestions = 正在搜尋建議項目
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = 停止搜尋建議
+ai-smart-form-fill-success-heading = 已將建議內容填入表單
+ai-smart-form-fill-success-description = 送出表單前請再次檢查，並填妥其餘欄位。
+ai-smart-form-fill-no-changes-heading = 未將任何資料填入表單
+ai-smart-form-fill-no-changes-description = 部分欄位可能有變更或已有內容。若要重試，請清除並選擇欄位，然後選擇「從其他來源填寫」。
+ai-smart-form-fill-no-suggestions-heading = 找不到任何建議
+ai-smart-form-fill-no-suggestions-description = 無法讀取這份表單，也無法從您選擇的來源找到適合的內容。改用其他來源可能會有幫助。
+ai-smart-form-fill-error-try-again-heading = 未將建議內容填入表單
+ai-smart-form-fill-error-try-again-description = 有些東西不對勁。請嘗試再次新增建議內容。
+ai-smart-form-fill-error-heading = 未加入建議內容
+ai-smart-form-fill-error-description = 有些東西不對勁。若要重試，請選擇表單欄位，然後選擇「從其他來源填寫」。
+ai-smart-form-fill-try-again-button =
+    .label = 重試

@@ -1,0 +1,494 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+## Chrome
+
+main-context-menu-open-link-new-smart-window =
+    .label = Wótkaz w nowem { -smart-window-brand-name } wócyniś
+    .accesskey = k
+appmenuitem-new-ai-window =
+    .label = Nowe { -smart-window-brand-name }
+    .value = Nowe { -smart-window-brand-name }
+appmenuitem-new-classic-window =
+    .label = Nowe klasiske wokno
+menu-file-new-ai-window =
+    .label = Nowe { -smart-window-brand-name }
+menu-file-new-classic-window =
+    .label = Nowe klasiske wokno
+menu-history-chats =
+    .label = Chaty
+menu-history-chats-recent =
+    .label = Nejnowše chaty
+smartwindow-fullpage-heading = { -smart-window-brand-name }
+smartwindow-document-title = Nowy rejtarik
+main-context-menu-open-link-new-smart-window-2 =
+    .label = W nowem { -smart-window-brand-name } wócyniś
+    .accesskey = i
+
+## Smart Window Toggle Button
+
+ai-window-toggleview-switch-classic =
+    .label = Klasiske wokno
+    .value = Klasiske wokno
+ai-window-toggleview-switch-classic-description =
+    .label = Standardne pśeglědowanje
+    .value = Standardne pśeglědowanje
+ai-window-toggleview-switch-ai =
+    .label = { -smart-window-brand-name }
+    .value = { -smart-window-brand-name }
+ai-window-toggleview-switch-ai-description =
+    .label = Pśi pśeglědowanju se pšašaś
+    .value = Pśi pśeglědowanju se pšašaś
+ai-window-toggleview-switch-private =
+    .label = Priwatne wokno
+ai-window-toggleview-open-private =
+    .label = Nowe priwatne wokno wócyniś
+ai-window-toggleview-status-label-active = { -smart-window-brand-name }
+ai-window-toggleview-status-label-inactive = Klasiske wokno
+toolbar-switcher-customizable-label-v2 =
+    .label = Šalter { -smart-window-brand-name }
+    .tooltiptext = Pśešaltujśo mjazy inteligentnym a klasiskim woknom
+
+## Input CTA
+
+aiwindow-input-cta-submit-label-chat = Pšašaś se
+aiwindow-input-cta-submit-label-navigate = Start
+aiwindow-input-cta-submit-label-search = Pytaś
+aiwindow-input-cta-submit-label-stop = Stoj
+# Text announced to screen readers when response generation starts.
+aiwindow-generation-started-announcement = Generěrowanje wótegrona jo se startowało
+aiwindow-input-cta-menu-label-chat = Pšašaś se
+aiwindow-input-cta-menu-label-navigate = K sedłoju
+# $searchEngineName (string) - The name of the default search engine
+aiwindow-input-cta-menu-label-search = Z { $searchEngineName } pytaś
+aiwindow-input-cta-menu-label-search-with = Pytaś z…
+aiwindow-input-cta-search-submenu-header = Pytaś
+aiwindow-input-cta-stop-button =
+    .aria-label = Generěrowanje wótegrona zastajiś
+    .title = Wótegrono zastajiś
+
+## Smartbar
+
+smartbar-placeholder =
+    .placeholder = Pšašaś se, pytaś abo URL zapódaś
+smartbar-placeholder-hint-1 = Wužywajśo @, aby nejnowše rejtariki naspomnjeł…
+smartbar-placeholder-hint-2 = Pšašajśo se něcogo…
+smartbar-placeholder-hint-3 = Zapódajśo webadresu…
+smartbar-placeholder-hint-4 = Web pśepytaś…
+
+## Mentions
+
+smartbar-mention-typing-placeholder = Rejtarik abo sedło wóznamjeniś
+smartbar-mentions-list-no-results-label = Žedne wuslědki namakane
+smartbar-mentions-list-tab-groups-label = Nejnowše kupki
+smartbar-mentions-list-recent-tabs-label = Nejnowše rejtariki
+
+## Context mentions menu toggle button
+
+smartbar-context-menu-button =
+    .aria-label = Rejtarik abo sedło pśidaś
+    .tooltiptext = Rejtarik abo sedło pśidaś
+
+## Website Chip
+
+aiwindow-website-chip-placeholder = Rejtarik abo sedło wóznamjeniś
+aiwindow-website-chip-history-deleted = Historija jo se wulašowała
+aiwindow-website-chip-remove-button =
+    .aria-label = Wótwónoźeś
+
+## Firstrun onboarding
+
+aiwindow-firstrun-title = Witajśo k { -smart-window-brand-name }
+aiwindow-firstrun-model-title-v2 = Wubjeŕśo model, aby zachopił
+aiwindow-firstrun-model-subtitle-v2 = Kuždy model móžo wam pomagaś, waše rejtariki zespominaś, pśirownowaś a wuslěźowaś. Pśešaltujśo kuždy cas.
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-fast-label-v2 = Malsny: { $shortName }
+aiwindow-firstrun-model-fast-body-v2 = Nejlěpjej za malsne wótegrona, gaž se malsnje gibjośo
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-flexible-label = Fleksibelny: { $shortName }
+aiwindow-firstrun-model-flexible-body = Gótowy za wšake nadawki
+# Recommended represents the chat brand and model we recommend for users. Only affects European users.
+aiwindow-firstrun-model-recommended = Dopórucony
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-personal-label-v2 = Wósobinski: { $shortName }
+aiwindow-firstrun-model-personal-body-v2 = Napórany za personalizěrowanu pomoc w někotarych rěcach
+aiwindow-firstrun-button = Zachopmy
+aiwindow-firstrun-back-button = Slědk
+aiwindow-firstrun-next-button = Dalej
+
+## These are labels describing model types in the smartbar model select.
+
+aiwindow-input-model-select-button-label-fast = Malsny
+aiwindow-input-model-select-button-label-allpurpose = Fleksibelny
+aiwindow-input-model-select-button-label-personal = Wósobinski
+aiwindow-input-model-select-button-label-custom = Swójski
+# Auto lets Smart Window pick the model for each request.
+aiwindow-input-model-select-button-label-auto = Awtomatiski
+aiwindow-input-model-select-default-badge =
+    .label = Standard
+    .title = Wubrany standardny model
+# Badge next to the Auto model in the smartbar model select, shown when Auto
+# isn't the default model.
+aiwindow-input-model-select-recommended-badge =
+    .label = Dopórucony
+    .title = Dopórucony model
+aiwindow-input-model-select-settings-link = Modelowe nastajenja
+
+## Descriptions shown under each model in the smartbar model select when the
+## Auto model is offered.
+
+aiwindow-input-model-select-auto-description = { -smart-window-brand-name } nejlěpšy model za waš nadawk wuběra
+aiwindow-input-model-select-fast-description = Malsne wótegrona, gaž se malsnje gibjośo
+aiwindow-input-model-select-flexible-description = Gótowy za wšake nadawki
+aiwindow-input-model-select-personal-description = Dobry, jolic w někotarych rěcach chattujośo a pśeglědujośo
+
+## Firstrun memories onboarding
+
+aiwindow-firstrun-memories-title = Wěcej wužytnych wótegronow, k wašym wuměnjenjam
+aiwindow-firstrun-memories-subtitle = { -smart-window-brand-name } móžo z wašych chatow, pśeglědowanja abo wobeju wuknuś, aby dopomnjeśa napórało. Pśez to budu wótegrona póněcom pomocnjejše.
+aiwindow-firstrun-memories-conversation-title = Źaržćo rozgrono w běgu
+aiwindow-firstrun-memories-conversation-body = Wuknjenje z chatow groni, až musyśo se mjenjej wóspjetowaś.
+aiwindow-firstrun-memories-relevance-title = Wěcej relewantnych wótegronow
+aiwindow-firstrun-memories-relevance-body = Wuknjenje z pśeglědowanja { -smart-window-brand-name } wětšy wobraz dawa.
+aiwindow-firstrun-memories-privacy-title = Priwatny pó designje
+aiwindow-firstrun-memories-privacy-body = Dopomnjeśa se na toś tom rěźe składuju. Wulašujśo abo znjemóžniśo je kuždy cas.
+aiwindow-firstrun-memories-choose-label = Wubjeŕśo, z cogož { -smart-window-brand-name } wuknjo
+aiwindow-firstrun-memories-checkbox-chats = Chaty w { -smart-window-brand-name }
+aiwindow-firstrun-memories-checkbox-browsing = W { -brand-product-name } pśeglědowaś
+aiwindow-firstrun-memories-update-settings = Aktualizěrujśo w nastajenjach kuždy cas.
+aiwindow-firstrun-memories-no-create = Som zrozměł. { -smart-window-brand-name } dopomnjeśa njenapórajo. Aktualizěrujśo w nastajenjach kuždy cas.
+
+## Firstrun set as default onboarding
+
+aiwindow-firstrun-default-title = Cyńśo { -smart-window-brand-name } k swójomu faworitoju
+aiwindow-firstrun-default-subtitle = Pśeglědowaś, pytaś a pšašaś se na jadnom městnje. Móžośo hyšći priwatne a klasiske wokna wócyniś, gaž cośo.
+aiwindow-firstrun-default-checkbox-label = { -brand-product-name } pśecej w { -smart-window-brand-name } wócyniś
+aiwindow-firstrun-default-checkbox-description = Změńśo w nastajenjach kuždy cas.
+
+## Ask Toolbar Button
+
+smartwindow-ask-button =
+    .label = Pšašaś se
+
+## Memories toggle button
+
+aiwindow-memories-on =
+    .aria-label = Dopomnjeśa zmóžnjone
+    .tooltiptext = Wužywajśo dopomnjeśa we wótegronach, gaž to jo pomocne
+aiwindow-memories-off =
+    .aria-label = Dopomnjeśa znjemóžnjone
+    .tooltiptext = Njewužywajśo dopomnjeśa we wótegronach
+
+## New Chat Button
+
+aiwindow-new-chat =
+    .aria-label = Nowy chat
+    .tooltiptext = Nowy chat
+
+## Close Sidebar Button
+
+aiwindow-close-sidebar =
+    .aria-label = Zacyniś
+    .tooltiptext = Zacyniś
+
+## Chat History Menu
+## The menu opened from the "..." button next to the new chat button. Its main
+## view links to the chat history subview and Smart Window settings; the chat
+## history subview lists recent chats and a shortcut to all chats.
+
+aiwindow-history-menu =
+    .aria-label = Dalšne nastajenja
+    .tooltiptext = Dalšne nastajenja
+aiwindow-history-menu-chat-history = Chattowa historija
+aiwindow-history-menu-back =
+    .aria-label = Slědk
+    .tooltiptext = Slědk
+aiwindow-history-menu-view-all-chats = Wšykne chaty pokazaś
+aiwindow-history-menu-settings = Nastajenja { -smart-window-brand-name }
+
+## Fullpage top actions
+## Labeled buttons shown at the top of the fullpage Smart Window.
+
+aiwindow-fullpage-new-chat =
+    .label = Nowy chat
+aiwindow-fullpage-chat-history =
+    .label = Chattowa historija
+# "More" is the label for a button that opens a menu of additional Smart Window
+# options (currently Smart Window settings) — i.e. "more actions/options", not
+# more content or more chat history.
+aiwindow-fullpage-more =
+    .label = Wěcej
+    .title = Wěcej
+
+## Sign out dialog
+
+fxa-signout-dialog-body-aiwindow = Synchronizěrowane daty we wašom konśe wóstanu. Wócynjone { -smart-window-brand-name(form: "lowercase-plural") } se do klasiskich woknow změniju.
+
+## Smart Window Toggle Button (in-page)
+
+smartwindow-switch-to-smart-window = K { -smart-window-brand-name } pśejś
+
+## Fullpage Footer Actions
+
+smartwindow-footer-chats =
+    .aria-label = Chaty
+    .label = Chaty
+    .tooltiptext = Chaty
+smartwindow-footer-history =
+    .aria-label = Historija
+    .label = Historija
+    .tooltiptext = Historija
+
+## Disclaimer
+## Text displayed to user to warn user about potential mistakes.
+
+smartwindow-disclaimer = KI móžo zmólki cyniś.
+
+## FirefoxView Chats
+## Chats in this context refers to chats saved from the Smart Window Assistant
+
+firefoxview-chats-nav = Chaty
+    .title = Chaty
+firefoxview-chats-header = Chaty
+firefoxview-chat-context-delete = Z chatow lašowaś
+    .accesskey = c
+# Placeholder for the input field to search in open tabs ("search" is a verb).
+firefoxview-search-text-box-chats =
+    .placeholder = Chaty pśepytaś
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-chat-date-today = Źinsa – { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-yesterday = Cora – { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+## Message displayed in Firefox View when the user has no chat data
+
+firefoxview-chats-empty-header = Slědk k wašym chatam
+firefoxview-chats-empty-description = Dokulaž { -smart-window-brand-name } wužywaśo, se waše chaty how składuju.
+
+## Count displayed in fxview chat search results
+
+firefoxview-search-chat-results-count =
+    { $count ->
+        [one] { $count } chat
+        [two] { $count } chata
+        [few] { $count } chaty
+       *[other] { $count } chatow
+    }
+
+## Clear browsing data dialog
+
+item-history-downloads-and-chat =
+    .label = Historija pśeglědowanja, ześěgnjenjow a chatow
+    .accesskey = H
+item-history-downloads-and-chat-description = Wulašujo historiju sedłow, ześěgnjenjow a chatow
+
+## Natural Language Interactions
+
+smart-window-confirm-select-all =
+    .aria-label = Wšykne wubraś
+    .label = Wšykne wubraś
+smart-window-confirm-deselect-all =
+    .aria-label = Wšykne wótwóliś
+    .label = Wšykne wótwóliś
+smart-window-close-confirm =
+    .aria-label = Napšašowanje pśetergnuś a zacyniś
+    .tooltiptext = Napšašowanje pśetergnuś a zacyniś
+smart-window-confirm-close-tab = Zacyniś
+# Variables
+#   $count (number) - Number of tabs to close
+smart-window-confirm-close-tabs =
+    { $count ->
+        [one] { $count } rejtarik zacyniś
+        [two] { $count } rejtarika zacyniś
+        [few] { $count } rejtariki zacyniś
+       *[other] { $count } rejtarikow zacyniś
+    }
+
+## Natural Language action callouts
+
+# Shown after the Smart Window closes the user’s current tab in response to a
+# natural language prompt action, anchored to the toolbar menu button.
+smartwindow-close-tab-callout-title = Rejtarik jo se zacynił
+smartwindow-close-tab-callout-subtitle = Wócyńśo rejtariki kuždy cas z historije znowego.
+
+## Smart Window new tab promo
+
+smart-window-default-promo-heading = { -smart-window-brand-name } k swójomu standardoju cyniś?
+smart-window-default-promo-message = { -brand-short-name } se kuždy raz w { -smart-window-brand-name } wócynja.
+smart-window-default-promo-primary-button = Ako standard wužywaś
+smart-window-default-promo-additional-button = Nic něnto
+
+## Feedback modal
+
+aiwindow-feedback-modal-title = Měnjenje źěliś
+aiwindow-feedback-what-worked-well = Co jo derje funkcioněrowało? Žedne wósobinske informacije, pšosym.
+aiwindow-feedback-choose-any = Wubjeŕśo wšykne pśigódne
+aiwindow-feedback-add-details = Pśidajśo drobnostki, jolic cośo. Žedne wósobinske informacije, pšosym.
+aiwindow-feedback-disclaimer = Zapódajśo swójo měnjenje a toś ten chat, aby { -brand-shorter-name } pomagał, { -smart-window-brand-name } pólěpšyś. Waše druge chaty priwatne wóstanu. <a data-l10n-name="learn-more">Dalšne informacije</a>
+aiwindow-feedback-submit = Wótpósłaś
+aiwindow-feedback-cancel = Pśetergnuś
+aiwindow-feedback-reason-incorrect-or-misleading = Wopacny abo torjecy
+aiwindow-feedback-reason-doesnt-address-my-request = Njewótpowědujo mójomu napšašowanjeju
+aiwindow-feedback-reason-lacks-personalization = Personalizacija abo kontekst felujo
+aiwindow-feedback-reason-performance-or-usability = Problem z wugbaśim abo wužywajobnosću
+aiwindow-feedback-reason-harmful-or-offensive = Škódny abo njepśistojny
+aiwindow-feedback-reason-other = Druge
+aiwindow-feedback-preview-report = Chatowe drobnostki pokazaś
+aiwindow-feedback-preview-report-with-page = Drobnostki chata a boka pokazaś
+aiwindow-feedback-include-page-content = Boki źěliś, kótarež su w toś tom chaśe referencěrowane
+
+## Smart Window ai-chat-grid
+
+aiwindow-ai-chat-grid-view-controls =
+    .aria-label = Naglědowe wugótowanje pśešaltowaś
+aiwindow-ai-chat-grid-list-view =
+    .aria-label = Modus pśešaltowaś: Lisćinowy naglěd
+    .tooltiptext = Lisćinowy naglěd
+aiwindow-ai-chat-grid-grid-view =
+    .aria-label = Modus pśešaltowaś: Naglěd kśidna
+    .tooltiptext = Naglěd kśidna
+
+## Smart Window new-tab conversation starters
+## These are short suggested user queries used to prompt the AI assistant when clicked on.
+## They then become the first message in the conversation.
+## When localizing, please write them as short instructions a user would give to an assistant.
+## They should also be concise and direct, but not at the expense of losing meaning.
+
+aiwindow-starter-writing-first-draft = Pišćo prědne nacerjenje
+aiwindow-starter-writing-improve = Pisanje pólěpšyś
+aiwindow-starter-writing-proofread = Pšawopis powěsći kontrolěrowaś
+aiwindow-starter-planning-simplify = Temu zjadnoriś
+aiwindow-starter-planning-brainstorm = Ideje gromaźiś
+aiwindow-starter-planning-plan = Pomagajśo, plan napóraś
+aiwindow-starter-browsing-history = Rejtariki w historiji pytaś
+aiwindow-starter-browsing-summarize = Rejtariki zespominaś
+aiwindow-starter-browsing-compare = Rejtariki pśirownaś
+
+## Conversation Starter Scroll Buttons
+## Scrolls the conversation-starter pill row toward its start/end.
+
+aiwindow-starter-scroll-start =
+    .aria-label = Slědk kulnuś
+    .tooltiptext = Slědk kulnuś
+aiwindow-starter-scroll-end =
+    .aria-label = Doprědka kulnuś
+    .tooltiptext = Doprědka kulnuś
+# Dismisses a "pick up where you left off" resume-activity suggestion pill.
+# Variables:
+#   $text (String) - The suggestion headline being dismissed
+aiwindow-starter-dismiss =
+    .aria-label = { $text } zachyśiś
+    .title = { $text } zachyśiś
+
+## Single-page onboarding
+
+# The line break is intentional and is preserved when displayed.
+smartwindow-onboarding-welcome-subtitle =
+    Pódpěra was, wěcy cyniś.
+    Planowaś, pśirownaś, wuslěźiś a wěcej.
+smartwindow-onboarding-title = Pśiměŕśo se jo.
+smartwindow-onboarding-subtitle = Konfigurěrujśo { -smart-window-brand-name } tak, kaž cośo. Pśewjeźćo kuždy cas změny w nastajenjach.
+smartwindow-onboarding-model-label = Wubjeŕśo swój model KI
+smartwindow-onboarding-model-description = Model jo zakład za chaty a akcije w { -smart-window-brand-name }.
+smartwindow-onboarding-model-auto = Awtomatiski
+# Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
+smartwindow-onboarding-model-recommended = Dopórucony
+smartwindow-onboarding-model-auto-description = { -smart-window-brand-name } nejlěpšy model za waš nadawk wuběra
+smartwindow-onboarding-model-mistral-description = Dobry, jolic w někotarych rěcach chattujośo a pśeglědujośo
+smartwindow-onboarding-model-gemini-description = Malsne wótegrona, gaž se malsnje gibjośo
+smartwindow-onboarding-memories-label = Wubjeŕśo, kak { -smart-window-brand-name } wó was wuknjo
+smartwindow-onboarding-memories-description = { -smart-window-brand-name } móžo z chatow, pśeglědowanja abo wobeju wuknuś, aby dopomnjeśa napórało. Wužywa je, aby wašo dožywjenje póněcom personalizěrowało.
+smartwindow-onboarding-memories-both = Chaty a pśeglědowanje
+smartwindow-onboarding-memories-browsing = Jano pśeglědowanje
+smartwindow-onboarding-memories-chats = Jano chaty
+smartwindow-onboarding-memories-none = Z aktiwity njewuknuś
+smartwindow-onboarding-memories-both-description = Chaty w { -smart-window-brand-name }, pśeglědowanje w { -brand-short-name }
+smartwindow-onboarding-memories-browsing-description = W { -brand-short-name } pśeglědowaś
+smartwindow-onboarding-memories-chats-description = Chaty w { -smart-window-brand-name }
+smartwindow-onboarding-memories-none-description = Buźośo mjenjej pśirězanych naraźenjow wiźeś a musyśo snaź drobnostki w někotarych chatach wóspjetowaś.
+smartwindow-onboarding-default-window =
+    .description = Wužywajśo to, gaž { -brand-short-name } startujo, znowego startujo abo wótkaze z drugich nałoženjow wócynja.
+    .label = W { -smart-window-brand-name } startowaś
+smartwindow-onboarding-save =
+    .label = Składowaś a gótowy
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = Ze žrědłow zapisaś
+ai-smart-form-fill-autocomplete-loading = Zacytujo se
+ai-smart-form-fill-autocomplete-sources-label = Ze žrědłow zapisaś
+ai-smart-form-fill-autocomplete-choose-tabs = Wócyńśo abo wubjeŕśo boki, kótarež se na toś ten formular póśěguju, aby wy naraźenja za awtomatiske wupołnjenje dostał
+ai-smart-form-fill-autocomplete-open-tabs = Wócyńśo boki, kótarež se na toś ten formular póśěguju, aby wy naraźenja za awtomatiske wupołnjenje dostał
+ai-smart-form-fill-close-review-button =
+    .label = Zacyniś
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } rejtarik
+        [two] { $tabs } rejtarika
+        [few] { $tabs } rejtariki
+       *[other] { $tabs } rejtarikow
+    }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = Žrědła wobźěłaś
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = Žrědła wobźěłaś
+ai-smart-form-fill-suggested-tabs-heading = Naraźone rejtariki
+ai-smart-form-fill-other-tabs-heading = Druge rejtariki
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = Wuběrk rejtarikow za „{ $tabTitle }“ pśešaltowaś
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Pśetergnuś
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Dokóńcony
+ai-smart-form-fill-fill-form-button =
+    .label = Formular wupołniś
+ai-smart-form-fill-review-heading = Naraźenja pśeglědowaś
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] Smy naraźenja za { $count } pólo namakali. Wobźěłajśo abo wulašujśo někake, kótarež njejo korektne.
+        [two] Smy naraźenja za { $count } póli namakali. Wobźěłajśo abo wulašujśo někake, kótarež njejo korektne.
+        [few] Smy naraźenja za { $count } póla namakali. Wobźěłajśo abo wulašujśo někake, kótarež njejo korektne.
+       *[other] Smy naraźenja za { $count } pólow namakali. Wobźěłajśo abo wulašujśo někake, kótarež njejo korektne.
+    }
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Pólo
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = Ku kóńcoju naraźenjow skócyś
+    .tooltiptext = Ku kóńcoju skócyś
+ai-smart-form-fill-cancel-review-button =
+    .label = Pśetergnuś
+ai-smart-form-fill-finding-suggestions = Naraźenja se pytaju
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = Pytanje za naraźenjami skóńcyś
+ai-smart-form-fill-success-heading = Naraźenja su se formularoju pśidali
+ai-smart-form-fill-success-description = Pśeglědujśo formular a wupołniśo zbytne póla, nježli až jen wótpósćełaśo.
+ai-smart-form-fill-no-changes-heading = Njejo se nic formularoju pśidało
+ai-smart-form-fill-no-changes-description = Někotare póla su se snaź změnili abo su južo wupołnjone byli. Aby znowego wopytał, wuprozniśo pólo, wubjeŕśo jo a wubjeŕśo pón Ze žrědłow zapisaś.
+ai-smart-form-fill-no-suggestions-heading = Žedne naraźenja namakane
+ai-smart-form-fill-no-suggestions-description = Njejsmy mógli toś ten formular cytaś abo dobre wótpowědniki w žrědłach namakaś. Snaź druge žrědła pomagaju.
+ai-smart-form-fill-error-try-again-heading = Naraźenja njejsu se formularoju pśidali
+ai-smart-form-fill-error-try-again-description = Něco njejo se raźiło. Wopytajśo znowego, naraźenja pśidaś.
+ai-smart-form-fill-error-heading = Naraźenja njejsu se pśidali
+ai-smart-form-fill-error-description = Něco njejo se raźiło. Wopytajśo hyšći raz, wubjeŕśo formularowe pólo a pón Ze žrědłow zapisaś.
+ai-smart-form-fill-try-again-button =
+    .label = Hyšći raz wopytaś
