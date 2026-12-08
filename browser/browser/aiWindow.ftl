@@ -1,0 +1,502 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+## Chrome
+
+main-context-menu-open-link-new-smart-window =
+    .label = Agor Dolen mewn { -smart-window-brand-name } Newydd
+    .accesskey = A
+appmenuitem-new-ai-window =
+    .label = { -smart-window-brand-name } newydd
+    .value = { -smart-window-brand-name } newydd
+appmenuitem-new-classic-window =
+    .label = Ffenest Glasurol Newydd
+menu-file-new-ai-window =
+    .label = { -smart-window-brand-name } newydd
+menu-file-new-classic-window =
+    .label = Ffenest Glasurol Newydd
+menu-history-chats =
+    .label = Sgyrsiau
+menu-history-chats-recent =
+    .label = Sgyrsiau Diweddar
+smartwindow-fullpage-heading = { -smart-window-brand-name }
+smartwindow-document-title = Tab Newydd
+main-context-menu-open-link-new-smart-window-2 =
+    .label = Agor mewn { -smart-window-brand-name } Newydd
+    .accesskey = A
+
+## Smart Window Toggle Button
+
+ai-window-toggleview-switch-classic =
+    .label = Ffenest Glasurol
+    .value = Ffenest Glasurol
+ai-window-toggleview-switch-classic-description =
+    .label = Pori safonol
+    .value = Pori safonol
+ai-window-toggleview-switch-ai =
+    .label = { -smart-window-brand-name }
+    .value = { -smart-window-brand-name }
+ai-window-toggleview-switch-ai-description =
+    .label = Gofyn wrth bori
+    .value = Gofyn wrth bori
+ai-window-toggleview-switch-private =
+    .label = Ffenestr Breifat
+ai-window-toggleview-open-private =
+    .label = Agor Ffenestr Breifat Newydd
+ai-window-toggleview-status-label-active = { -smart-window-brand-name }
+ai-window-toggleview-status-label-inactive = Ffenest Glasurol
+toolbar-switcher-customizable-label-v2 =
+    .label = Newidydd { -smart-window-brand-name }
+    .tooltiptext = Newid rhwng Ffenestri Clyfar neu Glasurol
+
+## Input CTA
+
+aiwindow-input-cta-submit-label-chat = Gofyn
+aiwindow-input-cta-submit-label-navigate = Mynd
+aiwindow-input-cta-submit-label-search = Chwilio
+aiwindow-input-cta-submit-label-stop = Aros
+# Text announced to screen readers when response generation starts.
+aiwindow-generation-started-announcement = Cynhyrchu ymateb wedi cychwyn
+aiwindow-input-cta-menu-label-chat = Gofyn
+aiwindow-input-cta-menu-label-navigate = Mynd i'r wefan
+# $searchEngineName (string) - The name of the default search engine
+aiwindow-input-cta-menu-label-search = Chwilio gyda { $searchEngineName }
+aiwindow-input-cta-menu-label-search-with = Chwilio gyda…
+aiwindow-input-cta-search-submenu-header = Chwilio
+aiwindow-input-cta-stop-button =
+    .aria-label = Stopio cynhyrchu'r ymateb
+    .title = Stopio'r ymateb
+
+## Smartbar
+
+smartbar-placeholder =
+    .placeholder = Gofyn, chwilio, neu deipio URL
+smartbar-placeholder-hint-1 = Defnyddiwch @ i sôn am dabiau diweddar…
+smartbar-placeholder-hint-2 = Gofyn unrhyw beth…
+smartbar-placeholder-hint-3 = Rhoi cyfeiriad gwe…
+smartbar-placeholder-hint-4 = Chwilio'r we…
+
+## Mentions
+
+smartbar-mention-typing-placeholder = Tagio tab neu wefan
+smartbar-mentions-list-no-results-label = Heb ganfod canlyniadau
+smartbar-mentions-list-tab-groups-label = Grwpiau diweddar
+smartbar-mentions-list-recent-tabs-label = Tabiau diweddar
+
+## Context mentions menu toggle button
+
+smartbar-context-menu-button =
+    .aria-label = Ychwanegu tab neu wefan
+    .tooltiptext = Ychwanegu tab neu wefan
+
+## Website Chip
+
+aiwindow-website-chip-placeholder = Tagio tab neu wefan
+aiwindow-website-chip-history-deleted = Hanes wedi'i ddileu
+aiwindow-website-chip-remove-button =
+    .aria-label = Tynnu
+
+## Firstrun onboarding
+
+aiwindow-firstrun-title = Croeso i { -smart-window-brand-name }
+aiwindow-firstrun-model-title-v2 = Dewiswch fodel i ddechrau
+aiwindow-firstrun-model-subtitle-v2 = Gall pob model eich helpu i grynhoi, cymharu ac archwilio ar draws eich tabiau. Newidiwch unrhyw bryd.
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-fast-label-v2 = Cyflym: { $shortName }
+aiwindow-firstrun-model-fast-body-v2 = Y gorau ar gyfer atebion cyflym pan fyddwch yn symud yn gyflym
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-flexible-label = Hyblyg: { $shortName }
+aiwindow-firstrun-model-flexible-body = Yn barod am amrywiaeth o dasgau
+# Recommended represents the chat brand and model we recommend for users. Only affects European users.
+aiwindow-firstrun-model-recommended = Argymhellwyd
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-personal-label-v2 = Personol: { $shortName }
+aiwindow-firstrun-model-personal-body-v2 = Wedi'i adeiladu ar gyfer cymorth personol ar draws ieithoedd
+aiwindow-firstrun-button = Ffwrdd â ni
+aiwindow-firstrun-back-button = Nôl
+aiwindow-firstrun-next-button = Nesaf
+
+## These are labels describing model types in the smartbar model select.
+
+aiwindow-input-model-select-button-label-fast = Cyflym
+aiwindow-input-model-select-button-label-allpurpose = Hyblyg
+aiwindow-input-model-select-button-label-personal = Personol
+aiwindow-input-model-select-button-label-custom = Cyfaddas
+# Auto lets Smart Window pick the model for each request.
+aiwindow-input-model-select-button-label-auto = Awtomatig
+aiwindow-input-model-select-default-badge =
+    .label = Rhagosodedig
+    .title = Y model dewis rhagosodedig
+# Badge next to the Auto model in the smartbar model select, shown when Auto
+# isn't the default model.
+aiwindow-input-model-select-recommended-badge =
+    .label = Cymeradwy
+    .title = Y model sy'n cael ei argymell
+aiwindow-input-model-select-settings-link = Gosodiadau'r model
+
+## Descriptions shown under each model in the smartbar model select when the
+## Auto model is offered.
+
+aiwindow-input-model-select-auto-description = Mae { -smart-window-brand-name } yn dewis y model gorau ar gyfer eich tasg
+aiwindow-input-model-select-fast-description = Atebion cyflym pan fyddwch chi ar frys
+aiwindow-input-model-select-flexible-description = Yn barod am amrywiaeth o dasgau
+aiwindow-input-model-select-personal-description = Yn dda os ydych chi'n sgwrsio a phori mewn sawl iaith
+
+## Firstrun memories onboarding
+
+aiwindow-firstrun-memories-title = Rhagor o atebion, ar eich telerau chi
+aiwindow-firstrun-memories-subtitle = Gall { -smart-window-brand-name } ddysgu o'ch sgyrsiau, pori, neu'r ddau i greu atgofion. Maen nhw'n gwneud atebion yn fwy defnyddiol dros amser.
+aiwindow-firstrun-memories-conversation-title = Cadwch y sgwrs i fynd
+aiwindow-firstrun-memories-conversation-body = Mae dysgu o sgyrsiau yn golygu y bydd yn rhaid i chi ailadrodd llai.
+aiwindow-firstrun-memories-relevance-title = Atebion mwy perthnasol
+aiwindow-firstrun-memories-relevance-body = Mae dysgu o bori yn rhoi'r darlun ehangach i { -smart-window-brand-name }.
+aiwindow-firstrun-memories-privacy-title = Wedi'i seilio ar breifatrwydd
+aiwindow-firstrun-memories-privacy-body = Mae atgofion yn cael eu cadw ar y ddyfais hon. Gallwch eu dileu neu eu diffodd ar unrhyw bryd.
+aiwindow-firstrun-memories-choose-label = Dewis beth mae { -smart-window-brand-name } yn dysgu ohono
+aiwindow-firstrun-memories-checkbox-chats = Sgyrsiau yn { -smart-window-brand-name }
+aiwindow-firstrun-memories-checkbox-browsing = Pori ar draws { -brand-product-name }
+aiwindow-firstrun-memories-update-settings = Diweddaru'r gosodiadau unrhyw bryd.
+aiwindow-firstrun-memories-no-create = Iawn. Fydd { -smart-window-brand-name } ddim yn creu atgofion. Diweddaru yn y gosodiadau ar unrhyw bryd.
+
+## Firstrun set as default onboarding
+
+aiwindow-firstrun-default-title = Gwneud { -smart-window-brand-name } eich prif ddewis
+aiwindow-firstrun-default-subtitle = Pori, chwilio, a gofyn mewn un man. Gallwch chi agor Windows Preifat a Chlasurol o hyd pan fydd angen.
+aiwindow-firstrun-default-checkbox-label = Agor { -brand-product-name } yn { -smart-window-brand-name } bob tro
+aiwindow-firstrun-default-checkbox-description = Newid i'r gosodiadau unrhyw bryd
+
+## Ask Toolbar Button
+
+smartwindow-ask-button =
+    .label = Gofyn
+
+## Memories toggle button
+
+aiwindow-memories-on =
+    .aria-label = Atgofion ymlaen
+    .tooltiptext = Defnyddio atgofion mewn ymatebion pan fydd hynny'n helpu
+aiwindow-memories-off =
+    .aria-label = Atgofion i ffwrdd
+    .tooltiptext = Peidio defnyddio atgofion mewn ymatebion
+
+## New Chat Button
+
+aiwindow-new-chat =
+    .aria-label = Sgwrs newydd
+    .tooltiptext = Sgwrs newydd
+
+## Close Sidebar Button
+
+aiwindow-close-sidebar =
+    .aria-label = Cau
+    .tooltiptext = Cau
+
+## Chat History Menu
+## The menu opened from the "..." button next to the new chat button. Its main
+## view links to the chat history subview and Smart Window settings; the chat
+## history subview lists recent chats and a shortcut to all chats.
+
+aiwindow-history-menu =
+    .aria-label = Rhagor o ddewisiadau
+    .tooltiptext = Rhagor o ddewisiadau
+aiwindow-history-menu-chat-history = Hanes sgwrsio
+aiwindow-history-menu-back =
+    .aria-label = Nôl
+    .tooltiptext = Nôl
+aiwindow-history-menu-view-all-chats = Gweld pob sgwrs
+aiwindow-history-menu-settings = Gosodiadau { -smart-window-brand-name }
+
+## Fullpage top actions
+## Labeled buttons shown at the top of the fullpage Smart Window.
+
+aiwindow-fullpage-new-chat =
+    .label = Sgwrs newydd
+aiwindow-fullpage-chat-history =
+    .label = Hanes sgwrsio
+# "More" is the label for a button that opens a menu of additional Smart Window
+# options (currently Smart Window settings) — i.e. "more actions/options", not
+# more content or more chat history.
+aiwindow-fullpage-more =
+    .label = Rhagor
+    .title = Rhagor
+
+## Sign out dialog
+
+fxa-signout-dialog-body-aiwindow = Bydd data wedi'i gydweddu'n aros yn eich cyfrif. Bydd agor { -smart-window-brand-name(plural-form: "true") } yn newid i Ffenestr Glasurol.
+
+## Smart Window Toggle Button (in-page)
+
+smartwindow-switch-to-smart-window = Newid i { -smart-window-brand-name }
+
+## Fullpage Footer Actions
+
+smartwindow-footer-chats =
+    .aria-label = Sgyrsiau
+    .label = Sgyrsiau
+    .tooltiptext = Sgyrsiau
+smartwindow-footer-history =
+    .aria-label = Hanes
+    .label = Hanes
+    .tooltiptext = Hanes
+
+## Disclaimer
+## Text displayed to user to warn user about potential mistakes.
+
+smartwindow-disclaimer = Gall AI wneud camgymeriadau.
+
+## FirefoxView Chats
+## Chats in this context refers to chats saved from the Smart Window Assistant
+
+firefoxview-chats-nav = Sgyrsiau
+    .title = Sgyrsiau
+firefoxview-chats-header = Sgyrsiau
+firefoxview-chat-context-delete = Dileu o'r Sgyrsiau
+    .accesskey = D
+# Placeholder for the input field to search in open tabs ("search" is a verb).
+firefoxview-search-text-box-chats =
+    .placeholder = Chwilio’r sgyrsiau
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-chat-date-today = Heddiw - { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-yesterday = Ddoe - { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+## Message displayed in Firefox View when the user has no chat data
+
+firefoxview-chats-empty-header = Ewch nôl i'ch sgyrsiau
+firefoxview-chats-empty-description = Wrth i chi ddefnyddio { -smart-window-brand-name }, bydd eich sgyrsiau'n cael eu cadw yma.
+
+## Count displayed in fxview chat search results
+
+firefoxview-search-chat-results-count =
+    { $count ->
+        [zero] { $count } tabiau
+        [one] { $count } tab
+        [two] { $count } dab
+        [few] { $count } thab
+        [many] { $count } thab
+       *[other] { $count } tab
+    }
+
+## Clear browsing data dialog
+
+item-history-downloads-and-chat =
+    .label = Hanes pori, llwytho i lawr a sgwrsio
+    .accesskey = H
+item-history-downloads-and-chat-description = Yn clirio gwefan, llwythi, a hanes sgwrsio
+
+## Natural Language Interactions
+
+smart-window-confirm-select-all =
+    .aria-label = Dewis y cyfan
+    .label = Dewis y cyfan
+smart-window-confirm-deselect-all =
+    .aria-label = Dad-ddewis y cyfan
+    .label = Dad-ddewis y cyfan
+smart-window-close-confirm =
+    .aria-label = Diddymu'r cais a chau
+    .tooltiptext = Diddymu'r cais a chau
+smart-window-confirm-close-tab = Cau
+# Variables
+#   $count (number) - Number of tabs to close
+smart-window-confirm-close-tabs =
+    { $count ->
+        [zero] Cau { $count } tabiau
+        [one] Cau { $count } tab
+        [two] Cau { $count } dab
+        [few] Cau { $count } thab
+        [many] Cau { $count } thab
+       *[other] Cau { $count } tab
+    }
+
+## Natural Language action callouts
+
+# Shown after the Smart Window closes the user’s current tab in response to a
+# natural language prompt action, anchored to the toolbar menu button.
+smartwindow-close-tab-callout-title = Tab wedi’i gau
+smartwindow-close-tab-callout-subtitle = Ailagor tabiau o Hanes unrhyw bryd.
+
+## Smart Window new tab promo
+
+smart-window-default-promo-heading = Gwneud { -smart-window-brand-name } eich dewis?
+smart-window-default-promo-message = Bydd { -brand-short-name } yn agor yn { -smart-window-brand-name } bob tro.
+smart-window-default-promo-primary-button = Gosod fel eich dewis
+smart-window-default-promo-additional-button = Nid nawr
+
+## Feedback modal
+
+aiwindow-feedback-modal-title = Rhannu adborth
+aiwindow-feedback-what-worked-well = Beth weithiodd yn dda? Dim manylion personol, os gwelwch yn dda.
+aiwindow-feedback-choose-any = Dewiswch unrhyw rai sy'n berthnasol
+aiwindow-feedback-add-details = Ychwanegwch fanylion os hoffech chi. Dim manylion personol, os gwelwch yn dda.
+aiwindow-feedback-disclaimer = Mae cyflwyno yn rhannu'ch adborth a'r sgwrs hon i helpu { -brand-shorter-name } i wella { -smart-window-brand-name }. Mae eich sgyrsiau eraill yn aros yn breifat. <a data-l10n-name="learn-more">Dysgu rhagor</a>
+aiwindow-feedback-submit = Cyflwyno
+aiwindow-feedback-cancel = Diddymu
+aiwindow-feedback-reason-incorrect-or-misleading = Anghywir neu gamarweiniol
+aiwindow-feedback-reason-doesnt-address-my-request = Dyw e ddim yn ateb fy nghais
+aiwindow-feedback-reason-lacks-personalization = Diffyg personoli neu gyd-destun
+aiwindow-feedback-reason-performance-or-usability = Mater perfformiad neu ddefnyddioldeb
+aiwindow-feedback-reason-harmful-or-offensive = Niweidiol neu sarhaus
+aiwindow-feedback-reason-other = Arall
+aiwindow-feedback-preview-report = Gweld manylion sgwrs
+aiwindow-feedback-preview-report-with-page = Gweld manylion sgwrs a thudalen
+aiwindow-feedback-include-page-content = Rhannu'r tudalennau sy'n cael eu cyfeirio atyn nhw yn y sgwrs hon
+
+## Smart Window ai-chat-grid
+
+aiwindow-ai-chat-grid-view-controls =
+    .aria-label = Newid cynllun golwg
+aiwindow-ai-chat-grid-list-view =
+    .aria-label = Modd newid: Golwg Rhestr
+    .tooltiptext = Golwg Rhestr
+aiwindow-ai-chat-grid-grid-view =
+    .aria-label = Modd newid: Golwg Grid
+    .tooltiptext = Golwg Grid
+
+## Smart Window new-tab conversation starters
+## These are short suggested user queries used to prompt the AI assistant when clicked on.
+## They then become the first message in the conversation.
+## When localizing, please write them as short instructions a user would give to an assistant.
+## They should also be concise and direct, but not at the expense of losing meaning.
+
+aiwindow-starter-writing-first-draft = Ysgrifennu drafft cyntaf
+aiwindow-starter-writing-improve = Gwella ysgrifennu
+aiwindow-starter-writing-proofread = Prawf ddarllen neges
+aiwindow-starter-planning-simplify = Symleiddio pwnc
+aiwindow-starter-planning-brainstorm = Datblygu syniadau
+aiwindow-starter-planning-plan = Helpu i greu cynllun
+aiwindow-starter-browsing-history = Canfod tabiau yn eich hanes
+aiwindow-starter-browsing-summarize = Crynhoi tabiau
+aiwindow-starter-browsing-compare = Cymharu tabiau
+
+## Conversation Starter Scroll Buttons
+## Scrolls the conversation-starter pill row toward its start/end.
+
+aiwindow-starter-scroll-start =
+    .aria-label = Sgrolio nôl
+    .tooltiptext = Sgrolio nôl
+aiwindow-starter-scroll-end =
+    .aria-label = Sgrolio ymlaen
+    .tooltiptext = Sgrolio ymlaen
+# Dismisses a "pick up where you left off" resume-activity suggestion pill.
+# Variables:
+#   $text (String) - The suggestion headline being dismissed
+aiwindow-starter-dismiss =
+    .aria-label = Cau { $text }
+    .title = Cau { $text }
+
+## Single-page onboarding
+
+# The line break is intentional and is preserved when displayed.
+smartwindow-onboarding-welcome-subtitle =
+    Mae'n gweithio ochr yn ochr â chi i wneud pethau.
+    Cynllunio, cymharu, archwilio, a mwy.
+smartwindow-onboarding-title = Gadewch i ni ei wneud yn addas i chi
+smartwindow-onboarding-subtitle = Gallwch osod { -smart-window-brand-name } fel sydd orau i chi. Gwnewch newidiadau unrhyw bryd yn y gosodiadau.
+smartwindow-onboarding-model-label = Dewis eich model AI
+smartwindow-onboarding-model-description = Mae'r model yn pweru sgyrsiau a gweithredoedd yn { -smart-window-brand-name }.
+smartwindow-onboarding-model-auto = Awto
+# Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
+smartwindow-onboarding-model-recommended = Cymeradwy
+smartwindow-onboarding-model-auto-description = Mae { -smart-window-brand-name } yn dewis y model gorau ar gyfer eich tasg
+smartwindow-onboarding-model-mistral-description = Yn dda os ydych chi'n sgwrsio a phori mewn sawl iaith
+smartwindow-onboarding-model-gemini-description = Atebion cyflym pan fyddwch chi ar frys
+smartwindow-onboarding-memories-label = Dewiswch sut mae { -smart-window-brand-name } yn dysgu amdanoch chi
+smartwindow-onboarding-memories-description = Gall { -smart-window-brand-name } ddysgu o sgyrsiau, pori, neu'r ddau i greu atgofion. Mae'n eu defnyddio i bersonoli'ch profiad dros amser.
+smartwindow-onboarding-memories-both = Sgyrsiau a phori
+smartwindow-onboarding-memories-browsing = Dim ond pori
+smartwindow-onboarding-memories-chats = Dim ond sgyrsiau
+smartwindow-onboarding-memories-none = Peidio dysgu o weithgaredd
+smartwindow-onboarding-memories-both-description = Sgyrsiau yn { -smart-window-brand-name } , yn pori ar draws { -brand-short-name }
+smartwindow-onboarding-memories-browsing-description = Yn pori ar draws { -brand-short-name }
+smartwindow-onboarding-memories-chats-description = Sgyrsiau yn { -smart-window-brand-name }
+smartwindow-onboarding-memories-none-description = Byddwch yn gweld llai o awgrymiadau wedi'u teilwra ac efallai y bydd angen i chi ailadrodd manylion ar draws sgyrsiau.
+smartwindow-onboarding-default-window =
+    .description = Defnyddiwch ef pan fydd { -brand-short-name } yn cychwyn, yn ailgychwyn, neu'n agor dolenni o apiau eraill.
+    .label = Cychwyn yn { -smart-window-brand-name }
+smartwindow-onboarding-save =
+    .label = Cadw a mynd
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = Llanw o'r ffynonellau
+ai-smart-form-fill-autocomplete-loading = Yn llwytho
+ai-smart-form-fill-autocomplete-sources-label = Llanw o'r ffynonellau
+ai-smart-form-fill-autocomplete-choose-tabs = Agorwch neu dewis tudalennau sy'n gysylltiedig â'r ffurflen hon i gael awgrymiadau awtolenwi
+ai-smart-form-fill-autocomplete-open-tabs = Agorwch dudalennau sy'n gysylltiedig â'r ffurflen hon i gael awgrymiadau awtolenwi
+ai-smart-form-fill-close-review-button =
+    .label = Cau
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } tab
+        [zero] { $tabs } tab
+        [two] { $tabs } dab
+        [few] { $tabs } thab
+        [many] { $tabs } thab
+       *[other] { $tabs } tab
+    }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = Golygu ffynonellau
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = Golygu'r ffynonellau
+ai-smart-form-fill-suggested-tabs-heading = Tabiau sy'n cael eu hawgrymu
+ai-smart-form-fill-other-tabs-heading = Tabiau eraill
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = Toglo'r dewis tab ar gyfer “{ $tabTitle }”
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Diddymu
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Gorffen
+ai-smart-form-fill-fill-form-button =
+    .label = Llanw ffurflen
+ai-smart-form-fill-review-heading = Adolygu awgrymiadau
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] Rydym wedi dod o hyd i awgrymiadau ar gyfer { $count } maes. Golygwch neu ddileu unrhyw beth sydd ddim yw'n gywir.
+        [zero] Rydym wedi dod o hyd i awgrymiadau ar gyfer { $count } maes. Golygwch neu ddileu unrhyw beth sydd ddim yw'n gywir.
+        [two] Rydym wedi dod o hyd i awgrymiadau ar gyfer { $count } maes. Golygwch neu ddileu unrhyw beth sydd ddim yw'n gywir.
+        [few] Rydym wedi dod o hyd i awgrymiadau ar gyfer { $count } maes. Golygwch neu ddileu unrhyw beth sydd ddim yw'n gywir.
+        [many] Rydym wedi dod o hyd i awgrymiadau ar gyfer { $count } maes. Golygwch neu ddileu unrhyw beth sydd ddim yw'n gywir.
+       *[other] Rydym wedi dod o hyd i awgrymiadau ar gyfer { $count } maes. Golygwch neu ddileu unrhyw beth sydd ddim yw'n gywir.
+    }
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Maes
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = Symud i waelod yr awgrymiadau
+    .tooltiptext = Symud i'r gwaelod
+ai-smart-form-fill-cancel-review-button =
+    .label = Diddymu
+ai-smart-form-fill-finding-suggestions = Dod o hyd i awgrymiadau
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = Stopio dod o hyd i awgrymiadau
+ai-smart-form-fill-success-heading = Awgrymiadau wedi'u hychwanegu at y ffurflen
+ai-smart-form-fill-success-description = Adolygwch y ffurflen a llanw unrhyw feysydd sy'n weddill cyn ei chyflwyno.
+ai-smart-form-fill-no-changes-heading = Dim wedi'i ychwanegu at y ffurflen
+ai-smart-form-fill-no-changes-description = Mae'n bosibl bod rhai meysydd wedi newid neu wedi'u llenwi'n barod. I geisio eto, cliriwch faes, ei dewis, ac yna dewis Llanw o ffynonellau.
+ai-smart-form-fill-no-suggestions-heading = Heb ganfod awgrymiadau
+ai-smart-form-fill-no-suggestions-description = Doedd dim modd i ni ddarllen y ffurflen hon na dod o hyd i gyfatebiaeth dda yn eich ffynonellau. Gall helpu i defnyddio ffynonellau eraill.
+ai-smart-form-fill-error-try-again-heading = Heb ychwanegu awgrymiadau at y ffurflen
+ai-smart-form-fill-error-try-again-description = Aeth rhywbeth o'i le. Ceisiwch ychwanegu awgrymiadau eto.
+ai-smart-form-fill-error-heading = Heb ychwanegu awgrymiadau
+ai-smart-form-fill-error-description = Aeth rhywbeth o'i le. I geisio eto, dewiswch faes ffurflen a dewiswch Llanw o ffynonellau.
+ai-smart-form-fill-try-again-button =
+    .label = Ceisio eto
