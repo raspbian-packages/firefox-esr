@@ -1,0 +1,486 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+## Chrome
+
+main-context-menu-open-link-new-smart-window =
+    .label = Abrir ligação numa nova { -smart-window-brand-name }
+    .accesskey = m
+appmenuitem-new-ai-window =
+    .label = Nova { -smart-window-brand-name }
+    .value = Nova { -smart-window-brand-name }
+appmenuitem-new-classic-window =
+    .label = Nova janela clássica
+menu-file-new-ai-window =
+    .label = Nova { -smart-window-brand-name }
+menu-file-new-classic-window =
+    .label = Nova janela clássica
+menu-history-chats =
+    .label = Chats
+menu-history-chats-recent =
+    .label = Chats Recentes
+smartwindow-fullpage-heading = { -smart-window-brand-name }
+smartwindow-document-title = Novo Separador
+main-context-menu-open-link-new-smart-window-2 =
+    .label = Abrir numa Nova { -smart-window-brand-name }
+    .accesskey = N
+
+## Smart Window Toggle Button
+
+ai-window-toggleview-switch-classic =
+    .label = Janela Clássica
+    .value = Janela Clássica
+ai-window-toggleview-switch-classic-description =
+    .label = Navegação padrão
+    .value = Navegação padrão
+ai-window-toggleview-switch-ai =
+    .label = { -smart-window-brand-name }
+    .value = { -smart-window-brand-name }
+ai-window-toggleview-switch-ai-description =
+    .label = Perguntar enquanto navega
+    .value = Perguntar enquanto navega
+ai-window-toggleview-switch-private =
+    .label = Janela Privada
+ai-window-toggleview-open-private =
+    .label = Abrir Nova Janela Privada
+ai-window-toggleview-status-label-active = { -smart-window-brand-name }
+ai-window-toggleview-status-label-inactive = Janela Clássica
+toolbar-switcher-customizable-label-v2 =
+    .label = Comutador { -smart-window-brand-name }
+    .tooltiptext = Alterne entre as Janelas Smart e Clássicas
+
+## Input CTA
+
+aiwindow-input-cta-submit-label-chat = Perguntar
+aiwindow-input-cta-submit-label-navigate = Ir
+aiwindow-input-cta-submit-label-search = Pesquisar
+aiwindow-input-cta-submit-label-stop = Parar
+# Text announced to screen readers when response generation starts.
+aiwindow-generation-started-announcement = Geração de resposta iniciada
+aiwindow-input-cta-menu-label-chat = Perguntar
+aiwindow-input-cta-menu-label-navigate = Ir para site
+# $searchEngineName (string) - The name of the default search engine
+aiwindow-input-cta-menu-label-search = Pesquisar com { $searchEngineName }
+aiwindow-input-cta-menu-label-search-with = Pesquisar com…
+aiwindow-input-cta-search-submenu-header = Pesquisar
+aiwindow-input-cta-stop-button =
+    .aria-label = Parar geração da resposta
+    .title = Parar resposta
+
+## Smartbar
+
+smartbar-placeholder =
+    .placeholder = Perguntar, pesquisar ou digitar um URL
+smartbar-placeholder-hint-1 = Usar @ para citar separadores recentes…
+smartbar-placeholder-hint-2 = Perguntar qualquer coisa…
+smartbar-placeholder-hint-3 = Introduza um endereço de Internet...
+smartbar-placeholder-hint-4 = Pesquisar na Internet...
+
+## Mentions
+
+smartbar-mention-typing-placeholder = Etiquetar um separador ou site
+smartbar-mentions-list-no-results-label = Sem resultados encontrados
+smartbar-mentions-list-tab-groups-label = Grupos recentes
+smartbar-mentions-list-recent-tabs-label = Separadores recentes
+
+## Context mentions menu toggle button
+
+smartbar-context-menu-button =
+    .aria-label = Adicionar um separador ou site
+    .tooltiptext = Adicionar um separador ou site
+
+## Website Chip
+
+aiwindow-website-chip-placeholder = Etiquetar um separador ou site
+aiwindow-website-chip-history-deleted = Histórico apagado
+aiwindow-website-chip-remove-button =
+    .aria-label = Remover
+
+## Firstrun onboarding
+
+aiwindow-firstrun-title = Bem-vindo ao { -smart-window-brand-name }
+aiwindow-firstrun-model-title-v2 = Escolha um modelo para começar
+aiwindow-firstrun-model-subtitle-v2 = Cada modelo pode ajudá-lo a resumir, comparar e explorar os seus separadores. Mude a qualquer altura.
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-fast-label-v2 = Rápido: { $shortName }
+aiwindow-firstrun-model-fast-body-v2 = Melhor para respostas rápidas quando você está a mover-se rapidamente
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-flexible-label = Flexível: { $shortName }
+aiwindow-firstrun-model-flexible-body = Pronto para uma variedade de tarefas
+# Recommended represents the chat brand and model we recommend for users. Only affects European users.
+aiwindow-firstrun-model-recommended = Recomendado
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-personal-label-v2 = Pessoal: { $shortName }
+aiwindow-firstrun-model-personal-body-v2 = Criado para ajuda personalizada em vários idiomas
+aiwindow-firstrun-button = Vamos lá
+aiwindow-firstrun-back-button = Retroceder
+aiwindow-firstrun-next-button = Seguinte
+
+## These are labels describing model types in the smartbar model select.
+
+aiwindow-input-model-select-button-label-fast = Rápido
+aiwindow-input-model-select-button-label-allpurpose = Flexível
+aiwindow-input-model-select-button-label-personal = Pessoal
+aiwindow-input-model-select-button-label-custom = Personalizado
+# Auto lets Smart Window pick the model for each request.
+aiwindow-input-model-select-button-label-auto = Automático
+aiwindow-input-model-select-default-badge =
+    .label = Predefinido
+    .title = O modelo predefinido selecionado
+# Badge next to the Auto model in the smartbar model select, shown when Auto
+# isn't the default model.
+aiwindow-input-model-select-recommended-badge =
+    .label = Recomendado
+    .title = O modelo recomendado
+aiwindow-input-model-select-settings-link = Definições do modelo
+
+## Descriptions shown under each model in the smartbar model select when the
+## Auto model is offered.
+
+aiwindow-input-model-select-auto-description = O { -smart-window-brand-name } escolhe o melhor modelo para a sua tarefa
+aiwindow-input-model-select-fast-description = Respostas rápidas quando está com pressa
+aiwindow-input-model-select-flexible-description = Pronto para uma variedade de tarefas
+aiwindow-input-model-select-personal-description = Bom se conversa e navega em múltiplos idiomas
+
+## Firstrun memories onboarding
+
+aiwindow-firstrun-memories-title = Respostas mais úteis, à sua medida
+aiwindow-firstrun-memories-subtitle = O { -smart-window-brand-name } pode aprender com as suas conversas, navegação ou ambos, para criar memórias. Elas tornam as respostas mais úteis ao longo do tempo.
+aiwindow-firstrun-memories-conversation-title = Continuar a conversa
+aiwindow-firstrun-memories-conversation-body = Ao aprender com as conversas, terá de repetir-se menos.
+aiwindow-firstrun-memories-relevance-title = Respostas mais relevantes
+aiwindow-firstrun-memories-relevance-body = Ao aprender com a sua navegação, a { -smart-window-brand-name } fica com uma visão mais abrangente.
+aiwindow-firstrun-memories-privacy-title = Concebido para privacidade
+aiwindow-firstrun-memories-privacy-body = As memórias estão armazenadas neste dispositivo. Apague ou desligue a qualquer altura.
+aiwindow-firstrun-memories-choose-label = Escolha o que o { -smart-window-brand-name } aprende
+aiwindow-firstrun-memories-checkbox-chats = Conversas no { -smart-window-brand-name }
+aiwindow-firstrun-memories-checkbox-browsing = Navegação através de { -brand-product-name }
+aiwindow-firstrun-memories-update-settings = Atualize nas definições a qualquer momento.
+aiwindow-firstrun-memories-no-create = Compreendi. O { -smart-window-brand-name } não irá criar memórias. Atualize nas definições a qualquer momento.
+
+## Firstrun set as default onboarding
+
+aiwindow-firstrun-default-title = Torne o { -smart-window-brand-name } o seu destino
+aiwindow-firstrun-default-subtitle = Navegue, pesquise e pergunte num único sítio. Pode ainda abrir janelas Privadas e Clássicas quando quiser.
+aiwindow-firstrun-default-checkbox-label = Abrir sempre o { -brand-product-name } na { -smart-window-brand-name }
+aiwindow-firstrun-default-checkbox-description = Alterar nas definições a qualquer momento
+
+## Ask Toolbar Button
+
+smartwindow-ask-button =
+    .label = Perguntar
+
+## Memories toggle button
+
+aiwindow-memories-on =
+    .aria-label = Memórias ativadas
+    .tooltiptext = Usar memórias nas respostas quando for útil
+aiwindow-memories-off =
+    .aria-label = Memórias desativadas
+    .tooltiptext = Não usar memórias nas respostas
+
+## New Chat Button
+
+aiwindow-new-chat =
+    .aria-label = Novo chat
+    .tooltiptext = Novo chat
+
+## Close Sidebar Button
+
+aiwindow-close-sidebar =
+    .aria-label = Fechar
+    .tooltiptext = Fechar
+
+## Chat History Menu
+## The menu opened from the "..." button next to the new chat button. Its main
+## view links to the chat history subview and Smart Window settings; the chat
+## history subview lists recent chats and a shortcut to all chats.
+
+aiwindow-history-menu =
+    .aria-label = Mais opções
+    .tooltiptext = Mais opções
+aiwindow-history-menu-chat-history = Histórico do chat
+aiwindow-history-menu-back =
+    .aria-label = Retroceder
+    .tooltiptext = Retroceder
+aiwindow-history-menu-view-all-chats = Ver todos os chats
+aiwindow-history-menu-settings = Definições do { -smart-window-brand-name }
+
+## Fullpage top actions
+## Labeled buttons shown at the top of the fullpage Smart Window.
+
+aiwindow-fullpage-new-chat =
+    .label = Novo chat
+aiwindow-fullpage-chat-history =
+    .label = Histórico do chat
+# "More" is the label for a button that opens a menu of additional Smart Window
+# options (currently Smart Window settings) — i.e. "more actions/options", not
+# more content or more chat history.
+aiwindow-fullpage-more =
+    .label = Mais
+    .title = Mais
+
+## Sign out dialog
+
+fxa-signout-dialog-body-aiwindow = Os dados sincronizados permanecerão na sua conta. Abrir a { -smart-window-brand-name(plural-form: "true") } irá mudar para Janelas Clássicas.
+
+## Smart Window Toggle Button (in-page)
+
+smartwindow-switch-to-smart-window = Mudar para { -smart-window-brand-name }
+
+## Fullpage Footer Actions
+
+smartwindow-footer-chats =
+    .aria-label = Chats
+    .label = Chats
+    .tooltiptext = Chats
+smartwindow-footer-history =
+    .aria-label = Histórico
+    .label = Histórico
+    .tooltiptext = Histórico
+
+## Disclaimer
+## Text displayed to user to warn user about potential mistakes.
+
+smartwindow-disclaimer = A IA pode cometer erros.
+
+## FirefoxView Chats
+## Chats in this context refers to chats saved from the Smart Window Assistant
+
+firefoxview-chats-nav = Chats
+    .title = Chats
+firefoxview-chats-header = Chats
+firefoxview-chat-context-delete = Apagar dos Chats
+    .accesskey = D
+# Placeholder for the input field to search in open tabs ("search" is a verb).
+firefoxview-search-text-box-chats =
+    .placeholder = Pesquisar chats
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-chat-date-today = Hoje - { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-yesterday = Ontem - { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+## Message displayed in Firefox View when the user has no chat data
+
+firefoxview-chats-empty-header = Volte aos seus chats
+firefoxview-chats-empty-description = Enquanto usa o { -smart-window-brand-name }, as suas conversas serão guardadas aqui.
+
+## Count displayed in fxview chat search results
+
+firefoxview-search-chat-results-count =
+    { $count ->
+        [one] { $count } chat
+       *[other] { $count } chats
+    }
+
+## Clear browsing data dialog
+
+item-history-downloads-and-chat =
+    .label = Histórico de navegação, de transferências e de chat
+    .accesskey = B
+item-history-downloads-and-chat-description = Limpa o histórico de sites, transferências e de chat
+
+## Natural Language Interactions
+
+smart-window-confirm-select-all =
+    .aria-label = Selecionar tudo
+    .label = Selecionar tudo
+smart-window-confirm-deselect-all =
+    .aria-label = Desselecionar tudo
+    .label = Desselecionar tudo
+smart-window-close-confirm =
+    .aria-label = Cancelar pedido e fechar
+    .tooltiptext = Cancelar pedido e fechar
+smart-window-confirm-close-tab = Fechar
+# Variables
+#   $count (number) - Number of tabs to close
+smart-window-confirm-close-tabs =
+    { $count ->
+        [one] Fechar { $count } separador
+       *[other] Fechar { $count } separadores
+    }
+
+## Natural Language action callouts
+
+# Shown after the Smart Window closes the user’s current tab in response to a
+# natural language prompt action, anchored to the toolbar menu button.
+smartwindow-close-tab-callout-title = Separador fechado
+smartwindow-close-tab-callout-subtitle = Reabrir separadores do Histórico a qualquer momento.
+
+## Smart Window new tab promo
+
+smart-window-default-promo-heading = Tornar { -smart-window-brand-name } como predefinido?
+smart-window-default-promo-message = O { -brand-short-name } será sempre aberto no { -smart-window-brand-name }.
+smart-window-default-promo-primary-button = Definir como predefinição
+smart-window-default-promo-additional-button = Agora não
+
+## Feedback modal
+
+aiwindow-feedback-modal-title = Partilhar feedback
+aiwindow-feedback-what-worked-well = O que funcionou bem? Nenhuma informação pessoal, por favor.
+aiwindow-feedback-choose-any = Escolha qualquer uma que se aplique
+aiwindow-feedback-add-details = Adicione detalhes se quiser. Nenhuma informação pessoal, por favor.
+aiwindow-feedback-disclaimer = Ao submeter partilha o seu feedback e este chat para ajudar o { -brand-shorter-name } a melhorar o { -smart-window-brand-name }. As suas outras conversas permanecem privadas. <a data-l10n-name="learn-more">Saber mais</a>
+aiwindow-feedback-submit = Submeter
+aiwindow-feedback-cancel = Cancelar
+aiwindow-feedback-reason-incorrect-or-misleading = Incorreto ou enganador
+aiwindow-feedback-reason-doesnt-address-my-request = Não responde ao meu pedido
+aiwindow-feedback-reason-lacks-personalization = Falta personalização ou contexto
+aiwindow-feedback-reason-performance-or-usability = Problema de desempenho ou usabilidade
+aiwindow-feedback-reason-harmful-or-offensive = Nocivo ou ofensivo
+aiwindow-feedback-reason-other = Outro
+aiwindow-feedback-preview-report = Ver detalhes do chat
+aiwindow-feedback-preview-report-with-page = Ver detalhes do chat e da página
+aiwindow-feedback-include-page-content = Partilhar as páginas referenciadas neste chat
+
+## Smart Window ai-chat-grid
+
+aiwindow-ai-chat-grid-view-controls =
+    .aria-label = Mudar esquema de vista
+aiwindow-ai-chat-grid-list-view =
+    .aria-label = Mudar modo: Vista em Lista
+    .tooltiptext = Vista em Lista
+aiwindow-ai-chat-grid-grid-view =
+    .aria-label = Mudar modo: Vista em Grelha
+    .tooltiptext = Vista em Grelha
+
+## Smart Window new-tab conversation starters
+## These are short suggested user queries used to prompt the AI assistant when clicked on.
+## They then become the first message in the conversation.
+## When localizing, please write them as short instructions a user would give to an assistant.
+## They should also be concise and direct, but not at the expense of losing meaning.
+
+aiwindow-starter-writing-first-draft = Escrever um primeiro rascunho
+aiwindow-starter-writing-improve = Melhorar a escrita
+aiwindow-starter-writing-proofread = Revisar uma mensagem
+aiwindow-starter-planning-simplify = Simplificar um tópico
+aiwindow-starter-planning-brainstorm = Debater ideias
+aiwindow-starter-planning-plan = Ajudar a criar um plano
+aiwindow-starter-browsing-history = Localizar separadores no histórico
+aiwindow-starter-browsing-summarize = Resumir separadores
+aiwindow-starter-browsing-compare = Comparar separadores
+
+## Conversation Starter Scroll Buttons
+## Scrolls the conversation-starter pill row toward its start/end.
+
+aiwindow-starter-scroll-start =
+    .aria-label = Deslocar para trás
+    .tooltiptext = Deslocar para trás
+aiwindow-starter-scroll-end =
+    .aria-label = Deslocar para a frente
+    .tooltiptext = Deslocar para a frente
+# Dismisses a "pick up where you left off" resume-activity suggestion pill.
+# Variables:
+#   $text (String) - The suggestion headline being dismissed
+aiwindow-starter-dismiss =
+    .aria-label = Dispensar { $text }
+    .title = Dispensar { $text }
+
+## Single-page onboarding
+
+# The line break is intentional and is preserved when displayed.
+smartwindow-onboarding-welcome-subtitle =
+    Trabalha consigo para o ajudar a realizar tarefas.
+    Planeia, compara, explora e muito mais.
+smartwindow-onboarding-title = Vamos torná-lo seu
+smartwindow-onboarding-subtitle = Configure o { -smart-window-brand-name } como quiser. Faça alterações a qualquer momento nas definições.
+smartwindow-onboarding-model-label = Escolha o seu modelo de IA
+smartwindow-onboarding-model-description = O modelo potencia conversas e ações no { -smart-window-brand-name }.
+smartwindow-onboarding-model-auto = Automático
+# Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
+smartwindow-onboarding-model-recommended = Recomendado
+smartwindow-onboarding-model-auto-description = { -smart-window-brand-name } escolhe o melhor modelo para a sua tarefa
+smartwindow-onboarding-model-mistral-description = Bom se conversa e navega em múltiplos idiomas
+smartwindow-onboarding-model-gemini-description = Respostas rápidas quando tem pressa
+smartwindow-onboarding-memories-label = Escolha como o { -smart-window-brand-name } aprende sobre si
+smartwindow-onboarding-memories-description = O { -smart-window-brand-name } pode aprender com as suas conversas, navegação, ou ambos para criar memórias. Ele usa-as para personalizar a sua experiência ao longo do tempo.
+smartwindow-onboarding-memories-both = Conversas e navegação
+smartwindow-onboarding-memories-browsing = Apenas navegação
+smartwindow-onboarding-memories-chats = Apenas conversas
+smartwindow-onboarding-memories-none = Não aprender com a atividade
+smartwindow-onboarding-memories-both-description = Conversas no { -smart-window-brand-name }, navegação no { -brand-short-name }
+smartwindow-onboarding-memories-browsing-description = Navegação através do { -brand-short-name }
+smartwindow-onboarding-memories-chats-description = Conversas no { -smart-window-brand-name }
+smartwindow-onboarding-memories-none-description = Irá ver menos sugestões personalizadas e poderá precisar de repetir os detalhes nas conversas.
+smartwindow-onboarding-default-window =
+    .description = Use-o quando o { -brand-short-name } iniciar, reiniciar, ou abrir ligações de outras aplicações.
+    .label = Iniciar em { -smart-window-brand-name }
+smartwindow-onboarding-save =
+    .label = Guardar e ir
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = Preencher a partir de fontes
+ai-smart-form-fill-autocomplete-loading = A carregar
+ai-smart-form-fill-autocomplete-sources-label = Preencher a partir de fontes
+ai-smart-form-fill-autocomplete-choose-tabs = Abrir ou selecionar páginas relacionadas com este formulário para obter sugestões de preenchimento automático
+ai-smart-form-fill-autocomplete-open-tabs = Abrir páginas relacionadas com este formulário para obter sugestões de preenchimento automático
+ai-smart-form-fill-close-review-button =
+    .label = Fechar
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count =
+    { $tabs ->
+        [one] { $tabs } separador
+       *[other] { $tabs } separadores
+    }
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = Editar fontes
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = Editar fontes
+ai-smart-form-fill-suggested-tabs-heading = Separadores sugeridos
+ai-smart-form-fill-other-tabs-heading = Outros separadores
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = Alternar seleção de separador para “{ $tabTitle }”
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = Cancelar
+ai-smart-form-fill-accept-tab-select-button =
+    .label = Feito
+ai-smart-form-fill-fill-form-button =
+    .label = Preencher formulário
+ai-smart-form-fill-review-heading = Rever sugestões
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description =
+    { $count ->
+        [one] Encontrámos sugestões para { $count } campo. Edite ou apague qualquer coisa que não esteja correta.
+       *[other] Encontrámos sugestões para { $count } campos. Edite ou apague qualquer coisa que não esteja correta.
+    }
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = Campo
+ai-smart-form-fill-jump-to-bottom =
+    .aria-label = Saltar para o fim das sugestões
+    .tooltiptext = Saltar para o fundo
+ai-smart-form-fill-cancel-review-button =
+    .label = Cancelar
+ai-smart-form-fill-finding-suggestions = A procurar sugestões
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = Parar de procurar sugestões
+ai-smart-form-fill-success-heading = Sugestões adicionadas ao formulário
+ai-smart-form-fill-success-description = Reveja o formulário e preencha quaisquer campos restantes antes de o submeter.
+ai-smart-form-fill-no-changes-heading = Nada adicionado ao formulário
+ai-smart-form-fill-no-changes-description = Alguns campos podem ter sido alterados ou já foram preenchidos. Para tentar novamente, limpe um campo, selecione-o, e depois escolha Preencher a partir das fontes.
+ai-smart-form-fill-no-suggestions-heading = Nenhumas sugestões encontradas
+ai-smart-form-fill-no-suggestions-description = Não conseguimos ler este formulário ou encontrar boas correspondências nas suas fontes. Utilizar fontes diferentes pode ajudar.
+ai-smart-form-fill-error-try-again-heading = As sugestões não foram adicionadas ao formulário
+ai-smart-form-fill-error-try-again-description = Algo correu mal. Tente adicionar sugestões novamente.
+ai-smart-form-fill-error-heading = As sugestões não foram adicionadas
+ai-smart-form-fill-error-description = Algo correu mal. Para tentar novamente, selecione um campo do formulário e escolha Preencher a partir das fontes.
+ai-smart-form-fill-try-again-button =
+    .label = Tentar novamente

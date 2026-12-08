@@ -1,0 +1,48 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+customize-mode-restore-defaults =
+    .label = Барқарор кардани пешфарзҳо
+customize-mode-menu-and-toolbars-header = Чизҳои дӯстдоштаи худро ба навори абзорҳо ё менюи саршор кашед.
+customize-mode-overflow-list-title = Менюи васеъшуда
+customize-mode-uidensity =
+    .label = Зичӣ
+customize-mode-done =
+    .label = Тайёр
+customize-mode-toolbars =
+    .label = Наворҳои абзорҳо
+customize-mode-titlebar =
+    .label = Навори унвон
+customize-mode-uidensity-menu-touch =
+    .label = Ламс кардан
+    .tooltiptext = Ламс кардан
+    .accesskey = Л
+customize-mode-uidensity-auto-touch-mode-checkbox =
+    .label = Истифодаи технологияи ламсӣ дар реҷаи планшет
+customize-mode-overflow-list-description = Барои нигоҳ доштани мавод дар зери даст, аммо берун аз навори абзорҳо, онро ба ин ҷой кашида, гузоред…
+customize-mode-uidensity-menu-normal =
+    .label = Муққарарӣ
+    .tooltiptext = Муққарарӣ
+    .accesskey = М
+customize-mode-uidensity-menu-compact-unsupported =
+    .label = Ҷафс (дастгирӣ намешавад)
+    .tooltiptext = Ҷафс (дастгирӣ намешавад)
+    .accesskey = Ҷ
+customize-mode-undo-cmd =
+    .label = Бекор кардан
+customize-mode-lwthemes-link-2 = Идоракунии мавзуъҳо
+customize-mode-lwthemes-link = Идоракунии мавзуъҳо
+customize-mode-touchbar-cmd =
+    .label = Танзим кардани навори ламсӣ…
+customize-mode-downloads-button-autohide =
+    .label = Агар холӣ бошад, тугмаро пинҳон кунед
+
+## Labels for the special items that can be added to toolbars in customize mode
+
+customize-mode-toolbarspring =
+    .title = Фазои чандир
+customize-mode-toolbarseparator =
+    .title = Хати ҷудокунанда
+customize-mode-toolbarspacer =
+    .title = Фазо
