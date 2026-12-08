@@ -1,0 +1,49 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+customize-mode-restore-defaults =
+    .label = Khôi phục về mặc định
+customize-mode-menu-and-toolbars-header = Kéo mục yêu thích của bạn vào thanh công cụ hoặc bảng chọn.
+customize-mode-overflow-list-title = Bảng chọn
+customize-mode-uidensity =
+    .label = Mật độ
+customize-mode-done =
+    .label = Xong
+customize-mode-toolbars =
+    .label = Thanh công cụ
+customize-mode-titlebar =
+    .label = Thanh tiêu đề
+customize-mode-uidensity-menu-touch =
+    .label = Chạm
+    .tooltiptext = Chạm
+    .accesskey = T
+customize-mode-uidensity-auto-touch-mode-checkbox =
+    .label = Sử dụng cảm ứng cho chế độ máy tính bảng
+customize-mode-overflow-list-description = Kéo và thả các mục vào đây để dễ sử dụng chúng và nó sẽ nằm ngoài thanh công cụ của bạn…
+customize-mode-uidensity-menu-normal =
+    .label = Bình thường
+    .tooltiptext = Bình thường
+    .accesskey = N
+customize-mode-uidensity-menu-compact-unsupported =
+    .label = Thu gọn (không được hỗ trợ)
+    .tooltiptext = Thu gọn (không được hỗ trợ)
+    .accesskey = C
+customize-mode-undo-cmd =
+    .label = Hoàn tác
+customize-mode-uidensity-link = Cài đặt mật độ cửa sổ
+customize-mode-lwthemes-link-2 = Quản lý chủ đề
+customize-mode-lwthemes-link = Quản lý chủ đề
+customize-mode-touchbar-cmd =
+    .label = Tùy biến Touch Bar…
+customize-mode-downloads-button-autohide =
+    .label = Ẩn nút khi trống
+
+## Labels for the special items that can be added to toolbars in customize mode
+
+customize-mode-toolbarspring =
+    .title = Khoảng cách linh động
+customize-mode-toolbarseparator =
+    .title = Dấu phân cách
+customize-mode-toolbarspacer =
+    .title = Khoảng trắng
