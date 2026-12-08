@@ -1,0 +1,415 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+## Chrome
+
+main-context-menu-open-link-new-smart-window =
+    .label = Keppeling iepenje yn in nij { -smart-window-brand-name }
+    .accesskey = T
+appmenuitem-new-ai-window =
+    .label = Nij { -smart-window-brand-name }
+    .value = Nij { -smart-window-brand-name }
+appmenuitem-new-classic-window =
+    .label = Nij klassyk finster
+menu-file-new-ai-window =
+    .label = Nij { -smart-window-brand-name }
+menu-file-new-classic-window =
+    .label = Nij klassyk finster
+menu-history-chats =
+    .label = Chats
+menu-history-chats-recent =
+    .label = Resinte chats
+smartwindow-fullpage-heading = { -smart-window-brand-name }
+smartwindow-document-title = Nij ljepblêd
+main-context-menu-open-link-new-smart-window-2 =
+    .label = Iepenje yn nij { -smart-window-brand-name }
+    .accesskey = I
+
+## Smart Window Toggle Button
+
+ai-window-toggleview-switch-classic =
+    .label = Klassyk finster
+    .value = Klassyk finster
+ai-window-toggleview-switch-classic-description =
+    .label = Standertnavigaasje
+    .value = Standertnavigaasje
+ai-window-toggleview-switch-ai =
+    .label = { -smart-window-brand-name }
+    .value = { -smart-window-brand-name }
+ai-window-toggleview-switch-ai-description =
+    .label = Freegje wylst jo navigearje
+    .value = Freegje wylst jo navigearje
+ai-window-toggleview-switch-private =
+    .label = Priveefinster
+ai-window-toggleview-open-private =
+    .label = Nij priveefinster iepenje
+ai-window-toggleview-status-label-active = { -smart-window-brand-name }
+ai-window-toggleview-status-label-inactive = Klassyk finster
+toolbar-switcher-customizable-label-v2 =
+    .label = { -smart-window-brand-name }-skeakeler
+    .tooltiptext = Wikselje tusken Tûke en klassike finsters
+
+## Input CTA
+
+aiwindow-input-cta-submit-label-chat = Freegje
+aiwindow-input-cta-submit-label-navigate = Gean
+aiwindow-input-cta-submit-label-search = Sykje
+aiwindow-input-cta-submit-label-stop = Stopje
+# Text announced to screen readers when response generation starts.
+aiwindow-generation-started-announcement = Oanmeitsjen antwurd start
+aiwindow-input-cta-menu-label-chat = Freegje
+aiwindow-input-cta-menu-label-navigate = Nei website
+# $searchEngineName (string) - The name of the default search engine
+aiwindow-input-cta-menu-label-search = Sykje mei { $searchEngineName }
+aiwindow-input-cta-menu-label-search-with = Sykje mei…
+aiwindow-input-cta-search-submenu-header = Sykje
+aiwindow-input-cta-stop-button =
+    .aria-label = Oanmeitsjen antwurd stopje
+    .title = Antwurd stopje
+
+## Smartbar
+
+smartbar-placeholder =
+    .placeholder = Freegje, sykje of in URL typje
+smartbar-placeholder-hint-1 = @ brûken om resinte ljepblêden te fermelden…
+smartbar-placeholder-hint-2 = Wat freegje…
+smartbar-placeholder-hint-3 = Fier in webadres yn…
+smartbar-placeholder-hint-4 = Sykje op it web…
+
+## Mentions
+
+smartbar-mention-typing-placeholder = In ljepblêd of website labelje
+smartbar-mentions-list-no-results-label = Gjin resultaten fûn
+smartbar-mentions-list-tab-groups-label = Resinte groepen
+smartbar-mentions-list-recent-tabs-label = Resinte ljepblêden
+
+## Context mentions menu toggle button
+
+smartbar-context-menu-button =
+    .aria-label = In ljepblêd of website tafoegje
+    .tooltiptext = In ljepblêd of website tafoegje
+
+## Website Chip
+
+aiwindow-website-chip-placeholder = In ljepblêd of website labelje
+aiwindow-website-chip-history-deleted = Skiednis fuortsmiten
+aiwindow-website-chip-remove-button =
+    .aria-label = Fuortsmite
+
+## Firstrun onboarding
+
+aiwindow-firstrun-title = Wolkom by { -smart-window-brand-name }
+aiwindow-firstrun-model-title-v2 = Kies in model om te begjinnen
+aiwindow-firstrun-model-subtitle-v2 = Elk model kin jo helpe om gear te fetsjen, te fergelykjen en ferkennen op al jo ljepblêden. Wikselje op elk winske momint.
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-fast-label-v2 = Fluch: { $shortName }
+aiwindow-firstrun-model-fast-body-v2 = It bêste foar flugge antwurden as jo fluch wurkje
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-flexible-label = Fleksibel: { $shortName }
+aiwindow-firstrun-model-flexible-body = Klear foar in breed skala oan taken
+# Recommended represents the chat brand and model we recommend for users. Only affects European users.
+aiwindow-firstrun-model-recommended = Oanrekommandearre
+# $shortName (string) - The short name of the model version
+aiwindow-firstrun-model-personal-label-v2 = Persoanlik: { $shortName }
+aiwindow-firstrun-model-personal-body-v2 = Boud foar personalisearre help yn meardere talen
+aiwindow-firstrun-button = Starte mar
+aiwindow-firstrun-back-button = Tebek
+aiwindow-firstrun-next-button = Folgjende
+
+## These are labels describing model types in the smartbar model select.
+
+aiwindow-input-model-select-button-label-fast = Fluch
+aiwindow-input-model-select-button-label-allpurpose = Fleksibel
+aiwindow-input-model-select-button-label-personal = Persoanlik
+aiwindow-input-model-select-button-label-custom = Oanpast
+# Auto lets Smart Window pick the model for each request.
+aiwindow-input-model-select-button-label-auto = Automatysk
+aiwindow-input-model-select-default-badge =
+    .label = Standert
+    .title = It selektearre standertmodel
+# Badge next to the Auto model in the smartbar model select, shown when Auto
+# isn't the default model.
+aiwindow-input-model-select-recommended-badge =
+    .label = Oanrekommandearre
+    .title = It oanrekommandearre model
+aiwindow-input-model-select-settings-link = Modelynstellingen
+
+## Descriptions shown under each model in the smartbar model select when the
+## Auto model is offered.
+
+aiwindow-input-model-select-auto-description = { -smart-window-brand-name } kiest it bêste model foar jo taak
+aiwindow-input-model-select-fast-description = Flugge antwurden as jo fluch foarút wolle
+aiwindow-input-model-select-flexible-description = Klear foar in breed skala oan taken
+aiwindow-input-model-select-personal-description = Goed as jo yn meardere talen chatte en sneupe
+
+## Firstrun memories onboarding
+
+aiwindow-firstrun-memories-title = Mear nuttige antwurden, op jo betingsten
+aiwindow-firstrun-memories-subtitle = { -smart-window-brand-name } kin leare fan jo chats, navigaasje, of beide, om oantinkens te meitsjen. Se meitsje antwurden yn ’e rin fan de tiid nuttiger.
+aiwindow-firstrun-memories-conversation-title = Hâld it petear geande
+aiwindow-firstrun-memories-conversation-body = Leare fan chats betsjut dat jo josels minder hoege te werheljen.
+aiwindow-firstrun-memories-relevance-title = Mear relevante antwurden
+aiwindow-firstrun-memories-relevance-body = Leare fan navigaasje jout { -smart-window-brand-name } it gruttere byld.
+aiwindow-firstrun-memories-privacy-title = Untwurpen foar privacy
+aiwindow-firstrun-memories-privacy-body = Oantinkens wurde op dit apparaat bewarre. Smyt se fuort of skeakelje se op elk winske momint út.
+aiwindow-firstrun-memories-choose-label = Kies wêrfan { -smart-window-brand-name } leart
+aiwindow-firstrun-memories-checkbox-chats = Chats yn { -smart-window-brand-name }
+aiwindow-firstrun-memories-checkbox-browsing = Sneupe mei { -brand-product-name }
+aiwindow-firstrun-memories-update-settings = Wurkje dit op elk winske momint by yn ynstellingen.
+aiwindow-firstrun-memories-no-create = Begrepen. { -smart-window-brand-name } sil gjin oantinkens meitsje. Wurkje dit op elk winske momint by yn ynstellingen.
+
+## Firstrun set as default onboarding
+
+aiwindow-firstrun-default-title = Meitsje { -smart-window-brand-name } jo favoryt
+aiwindow-firstrun-default-subtitle = Navigearje, sykje en freegje op ien plak. Jo kinne noch altyd priveefinsters en klassike finsters iepenje wannear’t jo wolle.
+aiwindow-firstrun-default-checkbox-label = { -brand-product-name } altyd iepenje yn { -smart-window-brand-name }
+aiwindow-firstrun-default-checkbox-description = Ynstellingen op elk winske momint wizigje
+
+## Ask Toolbar Button
+
+smartwindow-ask-button =
+    .label = Freegje
+
+## Memories toggle button
+
+aiwindow-memories-on =
+    .aria-label = Oantinkens oan
+    .tooltiptext = Oantinkens yn antwurden brûke wannear’t dit nuttich is
+aiwindow-memories-off =
+    .aria-label = Oantinkens út
+    .tooltiptext = Gjin oantinkens brûke yn antwurden
+
+## New Chat Button
+
+aiwindow-new-chat =
+    .aria-label = Nije chat
+    .tooltiptext = Nije chat
+
+## Close Sidebar Button
+
+aiwindow-close-sidebar =
+    .aria-label = Slute
+    .tooltiptext = Slute
+
+## Chat History Menu
+## The menu opened from the "..." button next to the new chat button. Its main
+## view links to the chat history subview and Smart Window settings; the chat
+## history subview lists recent chats and a shortcut to all chats.
+
+aiwindow-history-menu =
+    .aria-label = Mear opsjes
+    .tooltiptext = Mear opsjes
+aiwindow-history-menu-chat-history = Chatskiednis
+aiwindow-history-menu-back =
+    .aria-label = Tebek
+    .tooltiptext = Tebek
+aiwindow-history-menu-view-all-chats = Alle chats besjen
+aiwindow-history-menu-settings = { -smart-window-brand-name }-ynstellingen
+
+## Fullpage top actions
+## Labeled buttons shown at the top of the fullpage Smart Window.
+
+aiwindow-fullpage-new-chat =
+    .label = Nije chat
+aiwindow-fullpage-chat-history =
+    .label = Chatskiednis
+# "More" is the label for a button that opens a menu of additional Smart Window
+# options (currently Smart Window settings) — i.e. "more actions/options", not
+# more content or more chat history.
+aiwindow-fullpage-more =
+    .label = Mear
+    .title = Mear
+
+## Sign out dialog
+
+fxa-signout-dialog-body-aiwindow = Syngronisearre gegevens bliuwe yn jo account. Iepen { -smart-window-brand-name(plural-form: "true") } sille oerskeakelje nei klassike finsters.
+
+## Smart Window Toggle Button (in-page)
+
+smartwindow-switch-to-smart-window = Oerskeakelje nei { -smart-window-brand-name }
+
+## Fullpage Footer Actions
+
+smartwindow-footer-chats =
+    .aria-label = Chats
+    .label = Chats
+    .tooltiptext = Chats
+smartwindow-footer-history =
+    .aria-label = Skiednis
+    .label = Skiednis
+    .tooltiptext = Skiednis
+
+## Disclaimer
+## Text displayed to user to warn user about potential mistakes.
+
+smartwindow-disclaimer = AI kin flaters meitsje.
+
+## FirefoxView Chats
+## Chats in this context refers to chats saved from the Smart Window Assistant
+
+firefoxview-chats-nav = Chats
+    .title = Chats
+firefoxview-chats-header = Chats
+firefoxview-chat-context-delete = Fuortsmite út chats
+    .accesskey = F
+# Placeholder for the input field to search in open tabs ("search" is a verb).
+firefoxview-search-text-box-chats =
+    .placeholder = Chats trochsykje
+
+## Variables:
+##   $date (string) - Date to be formatted based on locale
+
+firefoxview-chat-date-today = Hjoed – { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-yesterday = Juster – { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-this-month = { DATETIME($date, dateStyle: "full") }
+firefoxview-chat-date-prev-month = { DATETIME($date, month: "long", year: "numeric") }
+
+## Message displayed in Firefox View when the user has no chat data
+
+firefoxview-chats-empty-header = Werom nei jo chats
+firefoxview-chats-empty-description = As jo { -smart-window-brand-name } brûke, wurde jo chats hjir bewarre.
+
+## Count displayed in fxview chat search results
+
+firefoxview-search-chat-results-count =
+    { $count ->
+        [one] { $count } chat
+       *[other] { $count } chats
+    }
+
+## Clear browsing data dialog
+
+item-history-downloads-and-chat =
+    .label = Navigaasje-, download- en chatskiednis
+    .accesskey = N
+item-history-downloads-and-chat-description = Wisket website-, download- en chatskiednis
+
+## Natural Language Interactions
+
+smart-window-confirm-select-all =
+    .aria-label = Alles selektearje
+    .label = Alles selektearje
+smart-window-confirm-deselect-all =
+    .aria-label = Alles deselektearje
+    .label = Alles deselektearje
+smart-window-close-confirm =
+    .aria-label = Oanfraach annulearje en slute
+    .tooltiptext = Oanfraach annulearje en slute
+smart-window-confirm-close-tab = Slute
+# Variables
+#   $count (number) - Number of tabs to close
+smart-window-confirm-close-tabs =
+    { $count ->
+        [one] { $count } ljepblêd slute
+       *[other] { $count } ljepblêden slute
+    }
+
+## Natural Language action callouts
+
+# Shown after the Smart Window closes the user’s current tab in response to a
+# natural language prompt action, anchored to the toolbar menu button.
+smartwindow-close-tab-callout-title = Ljepblêd sletten
+smartwindow-close-tab-callout-subtitle = Iepenje ljepblêden op elk momint opnij fan de skiednis út.
+
+## Smart Window new tab promo
+
+smart-window-default-promo-heading = { -smart-window-brand-name } jo standert meitsje?
+smart-window-default-promo-message = { -brand-short-name } iepenet elke kear yn { -smart-window-brand-name }.
+smart-window-default-promo-primary-button = Ynstelle as standert
+smart-window-default-promo-additional-button = No net
+
+## Feedback modal
+
+aiwindow-feedback-modal-title = Kommentaar diele
+aiwindow-feedback-what-worked-well = Wat wurke goed? Nim gjin persoanlike gegevens op.
+aiwindow-feedback-choose-any = Kies wat fan tapassing is
+aiwindow-feedback-add-details = Foegje as jo winske details ta. Nim gjin persoanlike gegevens op.
+aiwindow-feedback-disclaimer = It yntsjinjen dielt jo kommentaar en dizze chat om { -brand-shorter-name } te helpen { -smart-window-brand-name } te ferbetterjen. Jo oare chats bliuwe privee. <a data-l10n-name="learn-more">Mear ynfo</a>
+aiwindow-feedback-submit = Yntsjinje
+aiwindow-feedback-cancel = Annulearje
+aiwindow-feedback-reason-incorrect-or-misleading = Ferkeard of misliedend
+aiwindow-feedback-reason-doesnt-address-my-request = Giet net oer myn fersyk
+aiwindow-feedback-reason-lacks-personalization = Mist personalisaasje of kontekst
+aiwindow-feedback-reason-performance-or-usability = Probleem mei prestaasjes of brûkberens
+aiwindow-feedback-reason-harmful-or-offensive = Skealik of beledigjend
+aiwindow-feedback-reason-other = Oars
+aiwindow-feedback-preview-report = Chatdetails besjen
+aiwindow-feedback-preview-report-with-page = Chat- en sidedetails besjen
+aiwindow-feedback-include-page-content = De siden wêrnei yn dizze chat ferwezen wurdt diele
+
+## Smart Window ai-chat-grid
+
+aiwindow-ai-chat-grid-view-controls =
+    .aria-label = Werjefte-yndieling wikselje
+aiwindow-ai-chat-grid-list-view =
+    .aria-label = Modus wikselje: Listwerjefte
+    .tooltiptext = Listwerjefte
+aiwindow-ai-chat-grid-grid-view =
+    .aria-label = Modus wikselje: rasterwerjefte
+    .tooltiptext = Rasterwerjefte
+
+## Smart Window new-tab conversation starters
+## These are short suggested user queries used to prompt the AI assistant when clicked on.
+## They then become the first message in the conversation.
+## When localizing, please write them as short instructions a user would give to an assistant.
+## They should also be concise and direct, but not at the expense of losing meaning.
+
+aiwindow-starter-writing-first-draft = Skriuw in earste konsept
+aiwindow-starter-writing-improve = Ferbetterje it skriuwen
+aiwindow-starter-writing-proofread = Lês in berjocht nei
+aiwindow-starter-planning-simplify = Ferienfâldigje in ûnderwerp
+aiwindow-starter-planning-brainstorm = Gean los mei ideeën
+aiwindow-starter-planning-plan = Help in plan te meitsjen
+aiwindow-starter-browsing-history = Sykje ljepblêden yn de skiednis
+aiwindow-starter-browsing-summarize = Gearfetsje ljepblêden
+aiwindow-starter-browsing-compare = Fergelykje ljepblêden
+
+## Conversation Starter Scroll Buttons
+## Scrolls the conversation-starter pill row toward its start/end.
+
+aiwindow-starter-scroll-start =
+    .aria-label = Tebek scrolle
+    .tooltiptext = Tebek scrolle
+aiwindow-starter-scroll-end =
+    .aria-label = Foarút scrolle
+    .tooltiptext = Foarút scrolle
+# Dismisses a "pick up where you left off" resume-activity suggestion pill.
+# Variables:
+#   $text (String) - The suggestion headline being dismissed
+aiwindow-starter-dismiss =
+    .aria-label = { $text } slute
+    .title = { $text } slute
+
+## Single-page onboarding
+
+# The line break is intentional and is preserved when displayed.
+smartwindow-onboarding-welcome-subtitle =
+    It wurket mei jo gear om dingen dien te krijen.
+    Plan, fergelykje, ferken en mear.
+smartwindow-onboarding-title = Litte wy it fan jo meitsje
+smartwindow-onboarding-subtitle = Stel { -smart-window-brand-name } yn sa as jo dat wolle. Meitsje op elk momint wizigingen yn ynstellingen.
+smartwindow-onboarding-model-label = Kies jo AI-model
+smartwindow-onboarding-model-description = It model makket chats en aksjes yn { -smart-window-brand-name } mooglik.
+smartwindow-onboarding-model-auto = Automatysk
+# Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
+smartwindow-onboarding-model-recommended = Oanrekommandearre
+smartwindow-onboarding-model-auto-description = { -smart-window-brand-name } kiest it bêste model foar jo taak
+smartwindow-onboarding-model-mistral-description = Goed as jo yn meardere talen chatte en sneupe
+smartwindow-onboarding-model-gemini-description = Flugge antwurden as jo fluch foarút wolle
+smartwindow-onboarding-memories-label = Kies hoe’t { -smart-window-brand-name } jo leart kennen
+smartwindow-onboarding-memories-description = { -smart-window-brand-name } kin leare fan jo chats, navigaasje, of beide, om oantinkens te meitsjen. Se meitsje antwurden yn de rin fan de tiid nuttiger.
+smartwindow-onboarding-memories-both = Chats en navigaasje
+smartwindow-onboarding-memories-browsing = Allinnich navigaasje
+smartwindow-onboarding-memories-chats = Allinnich chats
+smartwindow-onboarding-memories-none = Net leare fan aktiviteit
+smartwindow-onboarding-memories-both-description = Chats yn { -smart-window-brand-name }, navigaasje yn { -brand-short-name }
+smartwindow-onboarding-memories-browsing-description = Navigearje mei { -brand-short-name }
+smartwindow-onboarding-memories-chats-description = Chats yn { -smart-window-brand-name }
+smartwindow-onboarding-memories-none-description = Jo sille minder oanpaste suggestjes sjen en moatte miskien details yn ferskate petearen werhelje.
+smartwindow-onboarding-default-window =
+    .description = Brûk dit wannear { -brand-short-name } start, opnij start of keppelingen fan oare apps út iepenet.
+    .label = Starte yn { -smart-window-brand-name }
+smartwindow-onboarding-save =
+    .label = Bewarje en trochgean
