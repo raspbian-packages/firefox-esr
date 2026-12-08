@@ -1,0 +1,58 @@
+# This Source Code Form is subject to the terms of the Mozilla Public
+# License, v. 2.0. If a copy of the MPL was not distributed with this
+# file, You can obtain one at http://mozilla.org/MPL/2.0/.
+
+
+## Headers used in the webextension permissions dialog,
+## See https://bug1308309.bmoattachments.org/attachment.cgi?id=8814612
+## for an example of the full dialog.
+## Note: This string will be used as raw markup. Avoid characters like <, >, &
+## Variables:
+##   $extension (String): replaced with the localized name of the extension.
+
+webext-perms-sideload-header = { $extension } சேர்க்கப்பட்டது
+
+##
+
+webext-perms-add =
+    .label = சேர்
+    .accesskey = A
+webext-perms-cancel =
+    .label = ரத்து
+    .accesskey = C
+webext-perms-sideload-text = உங்கள் கணினியில் உள்ள மற்றொரு நிரல் உங்கள் உலாவியில் பாதிக்கக்கூடிய துணை நிரல்களை நிறுவியுள்ளது. தயவுசெய்து இந்தத் துணைநிரலின் அனுமதி கோரிக்கைகளை மறுபரிசீலனைச் செய்து, இயக்கவும் அல்லது ரத்து செய்யவும் (இதை முடக்க).
+webext-perms-sideload-text-no-perms = உங்கள் கணினியில் உள்ள மற்றொரு நிரல் உங்கள் உலாவியில் பாதிக்கக்கூடிய துணை நிரலகளை நிறுவியுள்ளது. செயல்படுத்த அல்லது ரத்து செய்ய தேர்வு செய்யவும் (முடக்க).
+webext-perms-sideload-enable =
+    .label = செயற்படுத்து
+    .accesskey = E
+webext-perms-sideload-cancel =
+    .label = ரத்து
+    .accesskey = C
+webext-perms-update-accept =
+    .label = புதுப்பித்தல்
+    .accesskey = U
+webext-perms-optional-perms-list-intro = இதற்கு வேண்டும்:
+webext-perms-optional-perms-allow =
+    .label = அனுமதி
+    .accesskey = A
+webext-perms-optional-perms-deny =
+    .label = மறு
+    .accesskey = D
+webext-perms-host-description-all-urls = அனைத்து தளங்களுக்குமான உங்கள் தரவை அணுக
+# Variables:
+#   $domain (String): will be replaced by the DNS domain for which a webextension is requesting access (e.g., mozilla.org)
+webext-perms-host-description-wildcard = { $domain } களத்தில் உள்ள தளங்களுக்கான உங்கள் தரவை அணுக
+# Variables:
+#   $domain (String): will be replaced by the DNS host name for which a webextension is requesting access (e.g., www.mozilla.org)
+webext-perms-host-description-one-site = { $domain } என்பதற்கான உங்கள் தரவை அணுக
+# Title of the file picker opened when an extension saves a page as PDF.
+webext-save-as-pdf-dialog-title = இப்படி சேமி
+
+## Confirmation dialog shown when an extension requests to uninstall itself.
+## Variables:
+##   $extension (String): name of the extension which is about to be uninstalled.
+
+webext-uninstall-confirmation-title = { $extension } ஐ நீக்கு
+webext-uninstall-confirmation-message = நீட்சி “{ $extension }” நீக்கக் கோருகிறது. நீக்க விருப்பமா?
+webext-uninstall-confirmation-button-uninstall = நிறுவுல் நீக்கு
+webext-uninstall-confirmation-button-keep = நிறுவலில் வைத்திரு
